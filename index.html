@@ -33,7 +33,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 -->
-<meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>我的旅行地图</title><meta name="description" content="点亮去过的城市与风景，点击光点翻看每段旅程。">
+<meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>我的旅行地图</title><meta name="description" content="点亮去过的城市与风景，点击区域翻看每段旅程。">
 <style>
 *{box-sizing:border-box} :root{color-scheme:dark;--gold:#ffd184;--paper:#f4f6f8;--muted:#a5b7ce;--line:#ffffff22;--navy:#081526;--side:clamp(20px,4.5vw,100px)}body{margin:0;color:var(--paper);font:16px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--navy)}button,input,textarea{font:inherit;color:inherit}button{display:inline-flex;gap:8px;justify-content:center;align-items:center;padding:0;background:none;border:0;cursor:pointer;transition:.18s}button:hover{color:var(--gold)}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}button:disabled{opacity:.38;cursor:default}svg{vertical-align:middle;flex:none}h1,h2,p{margin:0}body>main{display:flex;flex-direction:column;min-height:685px;height:100dvh;overflow:hidden;background:radial-gradient(ellipse at 52% 42%,#122d46 0,#0a1d32 50%,#071423 83%)}header,.row,.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px}header{margin:0 var(--side);height:84px;border-bottom:1px solid var(--line);flex:none}h1{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-weight:700;letter-spacing:2px;font-size:25px}.brand{gap:13px}.brand svg{width:46px;color:var(--gold)}.row{justify-content:flex-start}.btn{background:#152b42;border:1px solid #ffffff24;border-radius:12px;font-size:15px;font-weight:500;padding:11px 18px;min-height:45px}.btn:hover{background:#203a55}.gold,.gold:hover{color:#2e210c;background:linear-gradient(110deg,#ffe1a5,#ffbf61);border:0;font-weight:650}.gold:hover{filter:brightness(1.08)}.ico{width:40px;height:40px;border-radius:11px}.ico:hover{background:#ffffff0f}.sub{font-size:14px;color:var(--muted)}.stats{display:flex;align-items:center;gap:clamp(16px,2vw,40px)}.stats>div{display:flex;align-items:baseline;gap:9px;font-size:14px;color:#c7d5e5}.stats b{font:normal 32px/1.1 Georgia,serif;color:var(--gold);font-variant-numeric:lining-nums}.stats i{height:22px;width:1px;background:var(--line)}.stage{position:relative;flex:auto;min-height:0}#map{width:100%;height:100%;touch-action:none;cursor:grab;display:block;outline-offset:-3px}#sky{width:100%;height:100%;position:absolute;pointer-events:none}.region{fill:url(#land);stroke:#607d98;stroke-width:.65;vector-effect:non-scaling-stroke;stroke-linejoin:round;cursor:pointer}.cityLabel{fill:#ffe1a4;stroke:#0c1d31;stroke-width:3.2px;stroke-linejoin:round;paint-order:stroke;font-weight:600}.candidate{cursor:pointer;fill:#b9cede;paint-order:stroke;stroke:#1c354d;stroke-width:2px;stroke-linejoin:round}.candidate rect{stroke:none}.candidate:hover circle{fill:#e9f4ff}.candidate:hover{fill:white}#map.picking .candidate{pointer-events:none}.mark:hover text{fill:white}.mark:hover circle:last-child{fill:white}.dragging,.dragging .region{cursor:grabbing!important}#texts,#grid{pointer-events:none}.mark{cursor:pointer}.mark:hover circle:nth-of-type(2){fill:white}.ocean{fill:#7694b4;opacity:.72;letter-spacing:3px;font:italic 12px Georgia,serif}.continent{fill:#dae7f7;opacity:.78;font-weight:500;letter-spacing:5px}.mapname{fill:#edf6ff;paint-order:stroke;stroke:#0a2039;stroke-width:3px;stroke-linejoin:round}.zoom{position:absolute;right:var(--side);bottom:46px;display:grid;border:1px solid #ffffff27;background:#0e2137ed;border-radius:14px;box-shadow:0 4px 20px #0002}.zoom button{height:44px;width:44px;border-radius:0}.zoom button+button{border-top:1px solid var(--line)}.tip{position:fixed;pointer-events:none;background:#071423f5;color:#fff;padding:6px 12px;font-size:14px;border:1px solid var(--line);border-radius:9px;z-index:3}.hints,.legend{position:absolute;bottom:14px;display:flex;gap:16px;align-items:center;font-size:13px;color:var(--muted)}.hints{left:50%;transform:translateX(-50%);white-space:nowrap;gap:7px;pointer-events:none}.legend{left:var(--side)}.legend span{display:flex;align-items:center;gap:7px}.legend span:before{content:"";display:block;width:9px;height:9px;border-radius:50%;background:#2e4c66;border:1px solid #b7d0e6}.legend span:first-child:before{background:var(--gold);box-shadow:0 0 8px #ffbd5d88}.source{position:absolute;bottom:13px;right:var(--side);font-size:12px;color:#899eb7}.foot{margin:0 var(--side);padding:18px 0 28px;border-top:1px solid var(--line)}.sectionhead{margin-bottom:15px}.sectionhead h2{font-size:18px;letter-spacing:1px;font-weight:600}.sectionhead button{font-size:14px;color:#c4d2e2}.sectionhead button:hover{color:var(--gold)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{position:relative;isolation:isolate;height:clamp(92px,12.5vh,142px);border-radius:15px;border:1px solid #ffffff24;box-shadow:0 6px 25px #0002;overflow:hidden;justify-content:start;text-align:left;padding:0 7%;background:#162b45;gap:0;min-width:0}.card:hover{transform:translateY(-3px);border-color:#ffe0a699;color:white}.card>svg{height:100%;width:100%;position:absolute;inset:0;z-index:-2}.card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071527eb,#07152782 41%,transparent 80%)}.card strong{font-size:21px;letter-spacing:1.5px;font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.card div{max-width:92%}.card small{display:block;margin-top:6px;color:#dae6ee;font-size:13px}.new{border:1px dashed #91abc960;border-radius:15px;color:#bacce0;min-height:90px;font-size:15px}.empty{grid-column:1/-1}.toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%);background:#203851;color:white;border:1px solid #45617d;box-shadow:0 8px 40px #0005;border-radius:14px;padding:12px 18px;font-size:14px;z-index:10;max-width:92%;width:max-content}.toast button{color:var(--gold);margin-left:13px}dialog{color:var(--paper);padding:24px;border:1px solid #43566e;background:#102339;border-radius:22px;width:min(455px,94vw);max-height:90dvh;overflow:auto;box-shadow:0 20px 100px #0006}dialog::backdrop{background:#020a16a8;backdrop-filter:blur(6px)}dialog[open]{animation:in .18s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}dialog .sectionhead{margin:0 0 15px}dialog .sectionhead h2{font-size:21px;overflow-wrap:anywhere}dialog .sectionhead .ico{margin-right:-7px;flex:none}input,textarea{padding:12px 14px;border:1px solid #ffffff32;background:#091b2d;border-radius:11px;width:100%;min-width:0}input::placeholder,textarea::placeholder{color:#91a6be}textarea{resize:vertical;min-height:86px}label,.caption{display:block;color:#b9cce0;font-size:14px;margin:17px 0 7px}.results{max-height:min(43vh,406px);overflow:auto;margin-top:12px;scrollbar-width:thin}.item{display:flex;width:100%;padding:13px 3px;gap:12px;justify-content:start;text-align:left;border-bottom:1px solid #ffffff14}.item span{flex:1;overflow-wrap:anywhere}.item small{display:block;font-size:13px;color:var(--muted);margin-top:3px}.item>svg,.amber{color:var(--gold)}.stack{display:grid;gap:10px;margin-top:18px}.danger{color:#ffb6ac}.banner{color:var(--gold);font-size:14px;margin-bottom:10px}.chips{display:flex;flex-wrap:wrap;gap:9px;margin:10px 0}.chips button{padding:6px 12px;font-size:14px;border-radius:24px;background:#1a344e;border:1px solid var(--line)}#pickbar{position:absolute;z-index:2;left:50%;transform:translateX(-50%);top:12px;width:max-content;max-width:93%;background:#132d45;padding:10px 14px;border-radius:13px;border:1px solid #ffd18480;box-shadow:0 8px 30px #0004;font-size:14px}#pickbar button{flex:none;color:var(--gold);margin-left:12px}#map.picking,#map.picking *{cursor:crosshair}#map.picking .mark{pointer-events:none}[hidden]{display:none!important}
 @media(max-width:980px){.stats{gap:13px}.stats>div{font-size:13px;gap:6px}.stats b{font-size:26px}.brand{gap:8px}h1{font-size:21px}.brand svg{width:37px}.tools .btn:not(.gold) span{display:none}.tools .btn{padding:9px 12px}.cards{gap:10px}.card strong{font-size:18px}.hints{display:none}}
@@ -49,17 +49,46 @@ SOFTWARE.
 #sync:hover{color:#ffdb95} .legend{gap:9px}#months button:first-child{color:var(--gold)}
 #transfer{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:940px){.hints{display:none}}@media(max-width:760px){.hints{display:flex}.legend{bottom:7px}#months button:first-child{letter-spacing:0}}
+.metric{display:flex;align-items:baseline;gap:8px;font-size:14px;color:#cfdeee;padding:5px 0;border-bottom:1px solid transparent}
+.metric:hover,.metric:focus-visible{color:#fff;border-color:#ffd18480}
+.wishCount b,.wishCount span,.wishItems .item>svg,.noWish>svg{color:#8aebdc}
+.noWish{padding:28px 4px 20px;text-align:center}.noWish small{font-size:14px;color:#b3c7db}
+.btn.mint{width:100%;justify-content:center;background:#88e5d6;color:#0a2630;border:none;font-weight:600;margin-top:12px}
+.legend{gap:12px}.legend .layer{display:flex;align-items:center;gap:6px;color:#c7d3e2;white-space:nowrap;border:1px solid transparent;padding:5px 8px;border-radius:20px}
+.legend .layer[aria-pressed=true]{color:#ffe3a4;background:#442f1c66;border-color:#e9b56266}
+.legend #goWish[aria-pressed=true]{color:#9af2e1;background:#09444488;border-color:#62d8c180}
+#goBeen:before{content:"";width:8px;height:8px;border-radius:50%;background:#ffbf5a;box-shadow:0 0 10px #ffbd5daa}
+#goWish svg{color:#8aebdc}.mintPin .cityLabel{fill:#a3ffed}
+#months.wishnav{display:flex;justify-content:center;padding:12px 0 2px}
+#months.wishnav button:first-child{display:inline-flex;align-items:center;gap:9px;line-height:1.55;padding:6px 18px;background:#16544655;border-color:#8cf1d13b;color:#a3ffed}
+#cityRule{line-height:1.75}.wishItems .item:hover{background:#123946}
+@media(max-width:1100px){.stats{gap:13px}.metric{font-size:13px;gap:5px}.stats b{font-size:25px}.hints{display:none}}
+@media(min-width:761px) and (max-width:905px){.metric{flex-direction:column;align-items:center;gap:2px}.stats{gap:8px}.brand h1{font-size:19px}}
+@media(max-width:760px){.metric{flex-direction:column;align-items:center;gap:4px;padding:0 2px}.stats b{font-size:27px}.stats{gap:7px}.legend{gap:4px}.hints{display:flex}.legend .layer{padding:6px 8px}#months.wishnav button:first-child{font-size:14px;letter-spacing:0}}
+@media(max-width:380px){.metric{font-size:12px}.legend{gap:1px}.legend .layer{padding:5px 6px}}
+#yearBar{position:absolute;z-index:2;top:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;padding:3px;gap:2px;border:1px solid #95c5ed30;background:#0b1d32ee;border-radius:23px;max-width:96%;overflow:auto;scrollbar-width:none;box-shadow:0 5px 16px #020d1f30}
+#yearBar button,.wishKey{display:flex;align-items:center;gap:6px;flex:none;white-space:nowrap;border:1px solid transparent;color:#dce6f5;font-size:13px;font-variant-numeric:tabular-nums;padding:5px 12px;border-radius:20px}
+#yearBar button[aria-pressed=true]{color:#fff;background:#36506b;border-color:#6d90ac5e}
+#yearBar button:hover{background:#395069}
+#yearBar i{height:11px;width:14px;border-radius:3px}
+.wishKey{color:#84f1d6}
+.areaFill{cursor:pointer}.areaFill:hover{fill-opacity:1;stroke:#fff}
+#goBeen:before{border-radius:2px;width:13px;height:11px;background:linear-gradient(110deg,#ffebad,#ffbf62,#ff8754,#fa526b);box-shadow:none}
+#texts{pointer-events:none}
+@media(max-width:1130px){.hints{display:none}}
+@media(max-width:760px){#yearBar{top:5px}#yearBar button,.wishKey{font-size:12px;gap:4px;padding:4px 7px}#yearBar i{height:9px;width:10px}.legend{bottom:10px;gap:2px}.legend .layer{padding:4px 5px}.source{display:block;top:46px;bottom:auto;right:10px;font-size:10px}.zoom button{width:34px;height:34px}#sync{font-size:10px;max-width:62px}.zoom{bottom:8px;right:10px}.legend{left:9px}}
+@media(max-width:370px){#yearBar button{padding:4px}.zoom button{width:30px}.legend .layer{padding:4px 3px;gap:3px}#goBeen:before{display:none}}
 </style></head>
 <body><main>
 <header><div class="row brand"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="23" cy="24" r="17"/><g transform="rotate(24 23 24)"><ellipse cx="23" cy="24" rx="8" ry="17"/><path d="M6 24H40M9 14Q23 20 37 14M9 34Q23 28 37 34"/></g><path d="M8 23C-10 45 27 35 42 16" stroke="#0c1c31" stroke-width="5"/><path d="M8 23C-10 45 27 35 42 16"/><path d="m40 3 1.8 5.4L47 10l-5.2 1.6L40 17l-1.8-5.4L33 10l5.2-1.6Z" fill="currentColor" stroke="none"/></svg><h1>我的旅行地图</h1></div>
 <div class="stats" id="stats"></div><div class="row tools"><button id="worldview" class="btn">世界地图</button><button class="btn gold" id="share">分享</button></div></header><nav id="months" aria-label="按月份筛选足迹"></nav>
-<div class="stage"><canvas id="sky"></canvas>
-<svg id="map" xmlns="http://www.w3.org/2000/svg" aria-label="可缩放世界地图，点击光点查看旅行记录" tabindex="0">
+<div class="stage"><nav id="yearBar" aria-label="按年份着色和筛选"></nav><canvas id="sky"></canvas>
+<svg id="map" xmlns="http://www.w3.org/2000/svg" aria-label="可缩放世界地图，点击区域查看旅行记录" tabindex="0">
 <defs><linearGradient id="land" x2=".2" y2="1"><stop stop-color="#36536e"/><stop offset="1" stop-color="#263f5b"/></linearGradient><radialGradient id="flare"><stop stop-color="#ffdc86" stop-opacity=".9"/><stop offset="1" stop-color="#ffbd52" stop-opacity="0"/></radialGradient></defs>
-<g id="world"><g id="grid" fill="none" stroke="#7291ad" opacity=".21"></g><g id="lands"></g></g><g id="texts" text-anchor="middle"></g><g id="pins"></g></svg>
+<g id="world"><g id="grid" fill="none" stroke="#7291ad" opacity=".21"></g><g id="lands"></g><g id="territories"></g></g><g id="texts" text-anchor="middle"></g><g id="pins"></g></svg>
 <div id="pickbar" hidden></div><div class="zoom"><button class="ico" id="plus" aria-label="放大" title="放大"></button><button class="ico" id="minus" aria-label="缩小" title="缩小"></button><button class="ico" id="focus" title="聚焦足迹" aria-label="聚焦足迹"></button><button class="ico" id="reset" aria-label="回到世界地图" title="回到世界地图"></button></div>
-<div class="legend"><span>到访地点</span><button id="sync" aria-live="polite" title="刷新足迹">同步中…</button></div><div class="hints" id="hint">点击光点查看足迹 · 拖动浏览世界</div><button class="source" id="info">Natural Earth</button></div>
-<section class="foot"><div class="sectionhead"><div class="row tripheading"><h2 id="recentTitle">2026年足迹</h2><button id="transfer" hidden></button></div><button id="all">全部足迹</button></div><div class="cards" id="recent"></div></section>
+<div class="legend"><button class="layer" id="goBeen" aria-pressed="true">去过</button><button class="layer" id="goWish" aria-pressed="false">想去</button><button id="sync" aria-live="polite" title="刷新足迹">同步中…</button></div><div class="hints" id="hint">按最近到访年份着色 · 点击区域看历次记录</div><button class="source" id="info">区域示意 · 地图说明</button></div>
+<section class="foot"><div class="sectionhead"><div class="row tripheading"><h2 id="recentTitle">历年足迹</h2><button id="transfer" hidden></button></div><button id="all">全部足迹</button></div><div class="cards" id="recent"></div></section>
 </main><div id="tip" class="tip" hidden></div><div role="status" class="toast" id="toast" hidden></div><dialog id="box"></dialog><script>
 'use strict';
 const {countries,extra,cities}={"countries":{"FJ":["斐济","Fiji","大洋洲"],"TZ":["坦桑尼亚","Tanzania","非洲"],"EH":["西撒哈拉","Western Sahara","非洲"],"CA":["加拿大","Canada","北美洲"],"US":["美国","United States","北美洲"],"KZ":["哈萨克斯坦","Kazakhstan","亚洲"],"UZ":["乌兹别克斯坦","Uzbekistan","亚洲"],"PG":["巴布亚新几内亚","Papua New Guinea","大洋洲"],"ID":["印度尼西亚","Indonesia","亚洲"],"AR":["阿根廷","Argentina","南美洲"],"CL":["智利","Chile","南美洲"],"CD":["刚果（金）","Congo - Kinshasa","非洲"],"SO":["索马里","Somalia","非洲"],"KE":["肯尼亚","Kenya","非洲"],"SD":["苏丹","Sudan","非洲"],"TD":["乍得","Chad","非洲"],"HT":["海地","Haiti","北美洲"],"DO":["多米尼加共和国","Dominican Republic","北美洲"],"RU":["俄罗斯","Russia","欧洲"],"BS":["巴哈马","Bahamas","北美洲"],"FK":["福克兰群岛","Falkland Islands","南美洲"],"NO":["挪威","Norway","欧洲"],"GL":["格陵兰","Greenland","北美洲"],"TF":["法属南部领地","French Southern Territories","南极洲"],"TL":["东帝汶","Timor-Leste","亚洲"],"ZA":["南非","South Africa","非洲"],"LS":["莱索托","Lesotho","非洲"],"MX":["墨西哥","Mexico","北美洲"],"UY":["乌拉圭","Uruguay","南美洲"],"BR":["巴西","Brazil","南美洲"],"BO":["玻利维亚","Bolivia","南美洲"],"PE":["秘鲁","Peru","南美洲"],"CO":["哥伦比亚","Colombia","南美洲"],"PA":["巴拿马","Panama","北美洲"],"CR":["哥斯达黎加","Costa Rica","北美洲"],"NI":["尼加拉瓜","Nicaragua","北美洲"],"HN":["洪都拉斯","Honduras","北美洲"],"SV":["萨尔瓦多","El Salvador","北美洲"],"GT":["危地马拉","Guatemala","北美洲"],"BZ":["伯利兹","Belize","北美洲"],"VE":["委内瑞拉","Venezuela","南美洲"],"GY":["圭亚那","Guyana","南美洲"],"SR":["苏里南","Suriname","南美洲"],"FR":["法国","France","欧洲"],"EC":["厄瓜多尔","Ecuador","南美洲"],"PR":["波多黎各","Puerto Rico","北美洲"],"JM":["牙买加","Jamaica","北美洲"],"CU":["古巴","Cuba","北美洲"],"ZW":["津巴布韦","Zimbabwe","非洲"],"BW":["博茨瓦纳","Botswana","非洲"],"NA":["纳米比亚","Namibia","非洲"],"SN":["塞内加尔","Senegal","非洲"],"ML":["马里","Mali","非洲"],"MR":["毛里塔尼亚","Mauritania","非洲"],"BJ":["贝宁","Benin","非洲"],"NE":["尼日尔","Niger","非洲"],"NG":["尼日利亚","Nigeria","非洲"],"CM":["喀麦隆","Cameroon","非洲"],"TG":["多哥","Togo","非洲"],"GH":["加纳","Ghana","非洲"],"CI":["科特迪瓦","Côte d’Ivoire","非洲"],"GN":["几内亚","Guinea","非洲"],"GW":["几内亚比绍","Guinea-Bissau","非洲"],"LR":["利比里亚","Liberia","非洲"],"SL":["塞拉利昂","Sierra Leone","非洲"],"BF":["布基纳法索","Burkina Faso","非洲"],"CF":["中非共和国","Central African Republic","非洲"],"CG":["刚果（布）","Congo - Brazzaville","非洲"],"GA":["加蓬","Gabon","非洲"],"GQ":["赤道几内亚","Equatorial Guinea","非洲"],"ZM":["赞比亚","Zambia","非洲"],"MW":["马拉维","Malawi","非洲"],"MZ":["莫桑比克","Mozambique","非洲"],"SZ":["斯威士兰","Eswatini","非洲"],"AO":["安哥拉","Angola","非洲"],"BI":["布隆迪","Burundi","非洲"],"IL":["以色列","Israel","亚洲"],"LB":["黎巴嫩","Lebanon","亚洲"],"MG":["马达加斯加","Madagascar","非洲"],"PS":["巴勒斯坦领土","Palestinian Territories","亚洲"],"GM":["冈比亚","Gambia","非洲"],"TN":["突尼斯","Tunisia","非洲"],"DZ":["阿尔及利亚","Algeria","非洲"],"JO":["约旦","Jordan","亚洲"],"AE":["阿拉伯联合酋长国","United Arab Emirates","亚洲"],"QA":["卡塔尔","Qatar","亚洲"],"KW":["科威特","Kuwait","亚洲"],"IQ":["伊拉克","Iraq","亚洲"],"OM":["阿曼","Oman","亚洲"],"VU":["瓦努阿图","Vanuatu","大洋洲"],"KH":["柬埔寨","Cambodia","亚洲"],"TH":["泰国","Thailand","亚洲"],"LA":["老挝","Laos","亚洲"],"MM":["缅甸","Myanmar (Burma)","亚洲"],"VN":["越南","Vietnam","亚洲"],"KP":["朝鲜","North Korea","亚洲"],"KR":["韩国","South Korea","亚洲"],"MN":["蒙古","Mongolia","亚洲"],"IN":["印度","India","亚洲"],"BD":["孟加拉国","Bangladesh","亚洲"],"BT":["不丹","Bhutan","亚洲"],"NP":["尼泊尔","Nepal","亚洲"],"PK":["巴基斯坦","Pakistan","亚洲"],"AF":["阿富汗","Afghanistan","亚洲"],"TJ":["塔吉克斯坦","Tajikistan","亚洲"],"KG":["吉尔吉斯斯坦","Kyrgyzstan","亚洲"],"TM":["土库曼斯坦","Turkmenistan","亚洲"],"IR":["伊朗","Iran","亚洲"],"SY":["叙利亚","Syria","亚洲"],"AM":["亚美尼亚","Armenia","亚洲"],"SE":["瑞典","Sweden","欧洲"],"BY":["白俄罗斯","Belarus","欧洲"],"UA":["乌克兰","Ukraine","欧洲"],"PL":["波兰","Poland","欧洲"],"AT":["奥地利","Austria","欧洲"],"HU":["匈牙利","Hungary","欧洲"],"MD":["摩尔多瓦","Moldova","欧洲"],"RO":["罗马尼亚","Romania","欧洲"],"LT":["立陶宛","Lithuania","欧洲"],"LV":["拉脱维亚","Latvia","欧洲"],"EE":["爱沙尼亚","Estonia","欧洲"],"DE":["德国","Germany","欧洲"],"BG":["保加利亚","Bulgaria","欧洲"],"GR":["希腊","Greece","欧洲"],"TR":["土耳其","Türkiye","亚洲"],"AL":["阿尔巴尼亚","Albania","欧洲"],"HR":["克罗地亚","Croatia","欧洲"],"CH":["瑞士","Switzerland","欧洲"],"LU":["卢森堡","Luxembourg","欧洲"],"BE":["比利时","Belgium","欧洲"],"NL":["荷兰","Netherlands","欧洲"],"PT":["葡萄牙","Portugal","欧洲"],"ES":["西班牙","Spain","欧洲"],"IE":["爱尔兰","Ireland","欧洲"],"NC":["新喀里多尼亚","New Caledonia","大洋洲"],"SB":["所罗门群岛","Solomon Islands","大洋洲"],"NZ":["新西兰","New Zealand","大洋洲"],"AU":["澳大利亚","Australia","大洋洲"],"LK":["斯里兰卡","Sri Lanka","亚洲"],"CN":["中国","China","亚洲"],"IT":["意大利","Italy","欧洲"],"DK":["丹麦","Denmark","欧洲"],"GB":["英国","United Kingdom","欧洲"],"IS":["冰岛","Iceland","欧洲"],"AZ":["阿塞拜疆","Azerbaijan","亚洲"],"GE":["格鲁吉亚","Georgia","亚洲"],"PH":["菲律宾","Philippines","亚洲"],"MY":["马来西亚","Malaysia","亚洲"],"BN":["文莱","Brunei","亚洲"],"SI":["斯洛文尼亚","Slovenia","欧洲"],"FI":["芬兰","Finland","欧洲"],"SK":["斯洛伐克","Slovakia","欧洲"],"CZ":["捷克","Czechia","欧洲"],"ER":["厄立特里亚","Eritrea","非洲"],"JP":["日本","Japan","亚洲"],"PY":["巴拉圭","Paraguay","南美洲"],"YE":["也门","Yemen","亚洲"],"SA":["沙特阿拉伯","Saudi Arabia","亚洲"],"AQ":["南极洲","Antarctica","南极洲"],"CY":["塞浦路斯","Cyprus","亚洲"],"MA":["摩洛哥","Morocco","非洲"],"EG":["埃及","Egypt","非洲"],"LY":["利比亚","Libya","非洲"],"ET":["埃塞俄比亚","Ethiopia","非洲"],"DJ":["吉布提","Djibouti","非洲"],"UG":["乌干达","Uganda","非洲"],"RW":["卢旺达","Rwanda","非洲"],"BA":["波斯尼亚和黑塞哥维那","Bosnia & Herzegovina","欧洲"],"MK":["北马其顿","North Macedonia","欧洲"],"RS":["塞尔维亚","Serbia","欧洲"],"ME":["黑山","Montenegro","欧洲"],"XK":["科索沃","Kosovo","欧洲"],"TT":["特立尼达和多巴哥","Trinidad & Tobago","北美洲"],"SS":["南苏丹","South Sudan","非洲"],"AD":["安道尔","Andorra","欧洲"],"LI":["列支敦士登","Liechtenstein","欧洲"],"MC":["摩纳哥","Monaco","欧洲"],"SM":["圣马力诺","San Marino","欧洲"],"VA":["梵蒂冈","Vatican City","欧洲"],"MT":["马耳他","Malta","欧洲"],"FO":["法罗群岛","Faroe Islands","欧洲"],"GI":["直布罗陀","Gibraltar","欧洲"],"IM":["马恩岛","Isle of Man","欧洲"],"GG":["根西岛","Guernsey","欧洲"],"JE":["泽西岛","Jersey","欧洲"],"AX":["奥兰群岛","Åland Islands","欧洲"],"SG":["新加坡","Singapore","亚洲"],"MV":["马尔代夫","Maldives","亚洲"],"BH":["巴林","Bahrain","亚洲"],"SC":["塞舌尔","Seychelles","非洲"],"MU":["毛里求斯","Mauritius","非洲"],"KM":["科摩罗","Comoros","非洲"],"ST":["圣多美和普林西比","São Tomé & Príncipe","非洲"],"CV":["佛得角","Cape Verde","非洲"],"RE":["留尼汪","Réunion","非洲"],"YT":["马约特","Mayotte","非洲"],"SH":["圣赫勒拿","St. Helena","非洲"],"BB":["巴巴多斯","Barbados","北美洲"],"AG":["安提瓜和巴布达","Antigua & Barbuda","北美洲"],"GD":["格林纳达","Grenada","北美洲"],"DM":["多米尼克","Dominica","北美洲"],"KN":["圣基茨和尼维斯","St. Kitts & Nevis","北美洲"],"LC":["圣卢西亚","St. Lucia","北美洲"],"VC":["圣文森特和格林纳丁斯","St. Vincent & Grenadines","北美洲"],"BM":["百慕大","Bermuda","北美洲"],"AW":["阿鲁巴","Aruba","北美洲"],"CW":["库拉索","Curaçao","北美洲"],"KY":["开曼群岛","Cayman Islands","北美洲"],"TC":["特克斯和凯科斯群岛","Turks & Caicos Islands","北美洲"],"VG":["英属维尔京群岛","British Virgin Islands","北美洲"],"VI":["美属维尔京群岛","U.S. Virgin Islands","北美洲"],"MQ":["马提尼克","Martinique","北美洲"],"GP":["瓜德罗普","Guadeloupe","北美洲"],"AI":["安圭拉","Anguilla","北美洲"],"MS":["蒙特塞拉特","Montserrat","北美洲"],"SX":["荷属圣马丁","Sint Maarten","北美洲"],"MF":["法属圣马丁","St. Martin","北美洲"],"BL":["圣巴泰勒米","St. Barthélemy","北美洲"],"BQ":["荷属加勒比区","Caribbean Netherlands","北美洲"],"PM":["圣皮埃尔和密克隆群岛","St. Pierre & Miquelon","北美洲"],"PW":["帕劳","Palau","大洋洲"],"FM":["密克罗尼西亚","Micronesia","大洋洲"],"MH":["马绍尔群岛","Marshall Islands","大洋洲"],"KI":["基里巴斯","Kiribati","大洋洲"],"NR":["瑙鲁","Nauru","大洋洲"],"WS":["萨摩亚","Samoa","大洋洲"],"TO":["汤加","Tonga","大洋洲"],"TV":["图瓦卢","Tuvalu","大洋洲"],"GU":["关岛","Guam","大洋洲"],"MP":["北马里亚纳群岛","Northern Mariana Islands","大洋洲"],"CK":["库克群岛","Cook Islands","大洋洲"],"PF":["法属波利尼西亚","French Polynesia","大洋洲"],"AS":["美属萨摩亚","American Samoa","大洋洲"],"NU":["纽埃","Niue","大洋洲"],"NF":["诺福克岛","Norfolk Island","大洋洲"],"WF":["瓦利斯和富图纳","Wallis & Futuna","大洋洲"],"TK":["托克劳","Tokelau","大洋洲"],"PN":["皮特凯恩群岛","Pitcairn Islands","大洋洲"],"CX":["圣诞岛","Christmas Island","亚洲"],"CC":["科科斯（基林）群岛","Cocos (Keeling) Islands","亚洲"],"GS":["南乔治亚和南桑威奇群岛","South Georgia & South Sandwich Islands","南美洲"]},"extra":[["AD","1.52","42.51"],["LI","9.55","47.16"],["MC","7.42","43.73"],["SM","12.46","43.94"],["VA","12.45","41.9"],["MT","14.42","35.9"],["FO","-6.9","62"],["GI","-5.35","36.14"],["IM","-4.5","54.2"],["GG","-2.55","49.47"],["JE","-2.1","49.2"],["AX","19.9","60.15"],["SG","103.82","1.35"],["MV","73.51","4.18"],["BH","50.55","26"],["SC","55.46","-4.66"],["MU","57.57","-20.25"],["KM","43.3","-11.7"],["ST","6.7","0.3"],["CV","-23.6","15.1"],["RE","55.53","-21.1"],["YT","45.16","-12.8"],["SH","-5.7","-15.96"],["BB","-59.56","13.18"],["AG","-61.8","17.1"],["GD","-61.68","12.1"],["DM","-61.36","15.4"],["KN","-62.75","17.3"],["LC","-60.97","13.9"],["VC","-61.2","13.2"],["BM","-64.78","32.3"],["AW","-70","12.52"],["CW","-68.97","12.18"],["KY","-81.25","19.32"],["TC","-71.8","21.8"],["VG","-64.62","18.45"],["VI","-64.9","18.33"],["MQ","-61.03","14.66"],["GP","-61.58","16.2"],["AI","-63.05","18.22"],["MS","-62.19","16.73"],["SX","-63.06","18.03"],["MF","-63.05","18.09"],["BL","-62.84","17.9"],["BQ","-68.28","12.17"],["PM","-56.18","46.78"],["PW","134.5","7.5"],["FM","158.2","6.9"],["MH","171.38","7.11"],["KI","172.98","1.4"],["NR","166.93","-0.52"],["WS","-171.75","-13.83"],["TO","-175.2","-21.1"],["TV","179.2","-8.52"],["GU","144.79","13.46"],["MP","145.75","15.18"],["CK","-159.78","-21.22"],["PF","-149.55","-17.6"],["AS","-170.7","-14.3"],["NU","-169.9","-19.06"],["NF","167.95","-29.03"],["WF","-176.18","-13.3"],["TK","-171.85","-9.17"],["PN","-130.1","-25.07"],["CX","105.62","-10.48"],["CC","96.83","-12.16"],["GS","-36.5","-54.3"]],"cities":[]};
@@ -85,8 +114,9 @@ function icon(name,n=19){return '<svg viewBox="0 0 24 24" width="'+n+'" height="
 for(let id of ['plus','minus','reset'])$(id).innerHTML=icon(id,21);
 $('all').insertAdjacentHTML('beforeend',icon('right',16));$('hint').insertAdjacentHTML('afterbegin',icon('pin',15));
 const codes=Object.keys(countries).sort((a,b)=>countries[a][0].localeCompare(countries[b][0],'zh')),cn=c=>countries[c][0];
-const annual=[{"name":"芽庄","id":"visit26_01_0","c":"VN","x":109.2,"y":12.24,"note":"","kind":"place","date":"2026-01","transit":false},{"id":"visit26_02_0","kind":"place","name":"邢台","c":"CN","x":114.48,"y":37.07,"date":"2026-02","note":""},{"id":"visit26_03_0","kind":"place","name":"大连","c":"CN","x":121.61,"y":38.91,"date":"2026-03","note":""},{"id":"visit26_04_0","kind":"place","name":"银川","c":"CN","x":106.23,"y":38.48,"date":"2026-04","note":""},{"id":"visit26_04_1","kind":"place","name":"中卫","c":"CN","x":105.18,"y":37.52,"date":"2026-04","note":""},{"id":"visit26_04_2","kind":"place","name":"深圳","c":"CN","x":114.06,"y":22.54,"date":"2026-04","note":""},{"id":"visit26_04_3","kind":"place","name":"香港","c":"CN","x":114.17,"y":22.32,"date":"2026-04","note":""},{"id":"visit26_05_0","kind":"place","name":"上海","c":"CN","x":121.47,"y":31.23,"date":"2026-05","note":""},{"id":"visit26_05_1","kind":"place","name":"杭州","c":"CN","x":120.16,"y":30.25,"date":"2026-05","note":""},{"id":"visit26_07_0","kind":"place","name":"首尔","c":"KR","x":126.98,"y":37.56,"date":"2026-07","note":""},{"id":"visit26_09_0","kind":"place","name":"厦门","c":"CN","x":118.09,"y":24.48,"date":"2026-09","note":""},{"id":"visit26_09_1","kind":"place","name":"丽江","c":"CN","x":100.23,"y":26.87,"date":"2026-09","note":""},{"id":"visit26_10_0","kind":"place","name":"福冈","c":"JP","x":130.4,"y":33.59,"date":"2026-10","note":"日本九州地区"},{"name":"熊本","id":"visit26_10_2","c":"JP","x":130.708,"y":32.803,"note":"日本九州 · 熊本市","kind":"place","date":"2026-10","transit":false},{"name":"高千穗","id":"visit26_10_3","c":"JP","x":131.3,"y":32.717,"note":"日本九州 · 宫崎县高千穗町","kind":"place","date":"2026-10","transit":false},{"name":"草千里","id":"visit26_10_4","c":"JP","x":131.053288,"y":32.883497,"note":"阿苏山 · 草千里之滨","kind":"place","date":"2026-10","transit":false},{"name":"天草","id":"visit26_10_5","c":"JP","x":130.131,"y":32.546,"note":"在天草出海追海豚。","kind":"place","date":"2026-10","transit":false},{"id":"visit26_10_1","kind":"place","name":"首尔","c":"KR","x":126.98,"y":37.56,"date":"2026-10","note":"九州行程，在首尔转机。","transit":true},{"id":"visit26_11_0","kind":"place","name":"贵阳","c":"CN","x":106.63,"y":26.65,"date":"2026-11","note":""},{"id":"visit26_12_0","kind":"place","name":"杭州","c":"CN","x":120.16,"y":30.25,"date":"2026-12","note":""},{"id":"visit26_12_1","kind":"place","name":"济州岛","c":"KR","x":126.53,"y":33.38,"date":"2026-12","note":""},{"id":"visit26_12_2","kind":"place","name":"大理","c":"CN","x":100.23,"y":25.6,"date":"2026-12","note":""}];
-let period='';
+const cityRule="按旅行目的地去重，顺德计入佛山，草千里计入阿苏。九寨沟、凤凰古城等各算一站，重复到访和转机不多计。";
+const initialFeed=[["年份","月份","地点","国家或地区","类型","经度","纬度","公开随笔","统计城市","类别"],[2026,1,"芽庄","越南","到访",109.2,12.24,null,"芽庄","已记录"],[2026,2,"邢台","中国","到访",114.48,37.07,null,"邢台","已记录"],[2026,3,"大连","中国","到访",121.61,38.91,null,"大连","已记录"],[2026,4,"银川","中国","到访",106.23,38.48,null,"银川","已记录"],[2026,4,"中卫","中国","到访",105.18,37.52,null,"中卫","已记录"],[2026,4,"深圳","中国","到访",114.06,22.54,null,"深圳","已记录"],[2026,4,"香港","中国","到访",114.17,22.32,null,"香港","已记录"],[2026,5,"上海","中国","到访",121.47,31.23,null,"上海","已记录"],[2026,5,"杭州","中国","到访",120.16,30.25,null,"杭州","已记录"],[2026,7,"首尔","韩国","到访",126.98,37.56,null,"首尔","已记录"],[2026,9,"厦门","中国","到访",118.09,24.48,null,"厦门","已记录"],[2026,9,"丽江","中国","到访",100.23,26.87,null,"丽江","已记录"],[2026,10,"福冈","日本","到访",130.4,33.59,"日本九州地区","福冈","已记录"],[2026,10,"熊本","日本","到访",130.708,32.803,"日本九州 · 熊本市","熊本","已记录"],[2026,10,"高千穗","日本","到访",131.3,32.717,"日本九州 · 宫崎县高千穗町","高千穗","已记录"],[2026,10,"草千里","日本","到访",131.053288,32.883497,"阿苏山 · 草千里之滨","阿苏","已记录"],[2026,10,"天草","日本","到访",130.131,32.546,"在天草出海追海豚。","天草","已记录"],[2026,10,"首尔","韩国","转机",126.98,37.56,"九州行程，在首尔转机。","首尔","已记录"],[2026,11,"贵阳","中国","到访",106.63,26.65,null,"贵阳","已记录"],[2026,12,"杭州","中国","到访",120.16,30.25,null,"杭州","已记录"],[2026,12,"济州岛","韩国","到访",126.53,33.38,null,"济州岛","已记录"],[2027,1,"大理","中国","到访",100.23,25.6,"云南 · 跨年","大理","已记录"],[2023,8,"秦皇岛","中国","到访",119.6,39.94,"河北","秦皇岛","已记录"],[2023,9,"张家界","中国","到访",110.48,29.12,"湖南","张家界","已记录"],[2023,9,"长沙","中国","到访",112.94,28.23,"湖南","长沙","已记录"],[2023,9,"凤凰古城","中国","到访",109.60268,27.95089,"湖南 · 湘西","凤凰古城","已记录"],[2024,2,"迪拜","阿拉伯联合酋长国","到访",55.2708,25.2048,null,"迪拜","已记录"],[2024,2,"阿布扎比","阿拉伯联合酋长国","到访",54.3773,24.4539,null,"阿布扎比","已记录"],[2024,5,"乌兰布统","中国","到访",117.15,42.54,"内蒙古 · 克什克腾旗","乌兰布统","已记录"],[2024,8,"南京","中国","到访",118.8,32.06,"江苏","南京","已记录"],[2024,8,"杭州","中国","到访",120.16,30.25,"浙江","杭州","已记录"],[2024,8,"诸暨","中国","到访",120.24,29.71,"浙江","诸暨","已记录"],[2024,8,"苏州","中国","到访",120.59,31.3,"江苏","苏州","已记录"],[2024,8,"湖州","中国","到访",120.09,30.89,"浙江","湖州","已记录"],[2026,6,"青岛","中国","到访",120.38,36.07,"端午节","青岛","已记录"],[2026,7,"深圳","中国","到访",114.06,22.54,"广东","深圳","已记录"],[2026,7,"广州","中国","到访",113.26,23.13,"广东","广州","已记录"],[2026,7,"顺德","中国","到访",113.293,22.805,"广东 · 佛山","佛山","已记录"],[2026,7,"中山","中国","到访",113.39,22.52,"广东","中山","已记录"],[2024,10,"深圳","中国","到访",114.06,22.54,"10–12月，月份约记","深圳","已记录"],[2024,10,"潮州","中国","到访",116.62,23.66,"10–12月，月份约记","潮州","已记录"],[2024,10,"汕头","中国","到访",116.68,23.35,"10–12月，月份约记","汕头","已记录"],[2024,11,"顺德","中国","到访",113.293,22.805,"10–12月，月份约记","佛山","已记录"],[2024,11,"广州","中国","到访",113.26,23.13,"10–12月，月份约记","广州","已记录"],[2024,12,"东莞","中国","到访",113.75,23.05,"10–12月，月份约记","东莞","已记录"],[2025,8,"九寨沟","中国","到访",103.91667,33.08333,"四川 · 月份约记","九寨沟","已记录"],[2025,11,"三亚","中国","到访",109.51,18.25,"海南","三亚","已记录"],[2025,12,"西双版纳","中国","到访",100.8,22.01,"云南","西双版纳","已记录"],[2026,12,"崇礼","中国","到访",115.28,40.97,"河北 · 云顶滑雪场","崇礼","已记录"],[null,null,"南极","南极洲","想去",0,-78,"南极洲",null,"地区"],[null,null,"新西兰","新西兰","想去",172,-41.4,null,null,"国家"],[null,null,"意大利","意大利","想去",12.5,42.6,null,null,"国家"],[null,null,"东非动物大迁徙","肯尼亚 / 坦桑尼亚","想去",35,-2,"塞伦盖蒂至马赛马拉，范围示意",null,"地区"],[null,null,"土耳其","土耳其","想去",35.2,39,null,null,"国家"],[null,null,"澳大利亚","澳大利亚","想去",134,-25.4,null,null,"国家"],[null,null,"釜山","韩国","想去",129.0756,35.18,null,null,"城市"],[null,null,"北海道","日本","想去",142.8,43.4,null,null,"地区"],[null,null,"东京","日本","想去",139.69,35.68,null,null,"城市"],[null,null,"大阪","日本","想去",135.5,34.69,null,null,"城市"],[null,null,"关西","日本","想去",135.85,34.95,null,null,"地区"],[null,null,"普吉岛","泰国","想去",98.34,7.95,null,null,"岛屿"],[null,null,"新加坡","新加坡","想去",103.83,1.35,null,null,"国家"],[null,null,"富国岛","越南","想去",103.96,10.23,null,null,"岛屿"],[null,null,"亚庇","马来西亚","想去",116.073,5.98,null,null,"城市"],[null,null,"巴厘岛","印度尼西亚","想去",115.18,-8.4,null,null,"岛屿"],[null,null,"香格里拉","中国","想去",99.7,27.83,"云南",null,"城市"],[null,null,"普洱","中国","想去",100.97,22.79,"云南",null,"城市"],[null,null,"景迈山","中国","想去",100,22.2,"云南 · 普洱",null,"景点"],[null,null,"腾冲","中国","想去",98.49,25.02,"云南",null,"城市"],[null,null,"长白山","中国","想去",128.06,42.03,"吉林",null,"景点"],[null,null,"西藏","中国","想去",88.5,31.45,null,null,"地区"],[null,null,"桂林","中国","想去",110.29,25.27,"广西",null,"城市"],[null,null,"延吉","中国","想去",129.51,42.9,"吉林",null,"城市"]];
+let period='',view='been';
 const samePlace=(a,b)=>a.c===b.c&&a.name===b.name&&a.kind===b.kind;
 const monthKey=n=>activeYear()+'-'+String(n).padStart(2,'0');
 const when=s=>s?s.slice(0,4)+'年'+Number(s.slice(5,7))+'月'+(s.length===10?Number(s.slice(8))+'日':''):'未填日期';
@@ -95,30 +125,44 @@ const years=()=>[...new Set(logs.map(r=>r.date.slice(0,4)))].sort().reverse();
 const activeYear=()=>period.split('-')[0]||'';
 const matches=(d,p)=>p.startsWith('-')?d.endsWith(p):d.startsWith(p);
 const selection=()=>logs.filter(r=>matches(r.date,period)).sort(desc);
-const distinct=arr=>[...new Map(arr.filter(r=>r.kind==='place'&&!r.transit).map(r=>[r.c+'|'+r.name,r])).values()];
-let logs=annual;
+const distinct=arr=>{const seen=new Map();for(let r of arr.filter(r=>r.kind==='place'&&!r.transit).sort(desc)){let k=r.c+'|'+r.name;if(!seen.has(k))seen.set(k,r)}return [...seen.values()]};
+let logs=[],wishes=[];
+function present(rows){
+ logs=rows.filter(r=>!r.wish);
+ wishes=uniqueBy(rows.filter(r=>r.wish&&!logs.some(a=>!a.transit&&a.c===r.c&&(r.category==='国家'||a.name===r.name||(r.category==='城市'&&a.city===r.name)))),r=>r.c+'|'+r.name);
+ if(view==='wish'&&!wishes.length)view='been'
+}
+
 let timer,mode=null;
 function showVisits(r){
  const visits=logs.filter(x=>samePlace(x,r)).sort(desc);
- popup(r.name,'<p class="banner">'+esc(cn(r.c))+' · '+visits.filter(v=>!v.transit).length+'次到访</p>'+visits.map(x=>'<section class="visit"><strong>'+when(x.date)+(x.transit?' · 转机':'')+'</strong>'+(x.note?'<p>'+esc(x.note)+'</p>':'')+'</section>').join('')+'<div class="stack"><button class="btn gold" id="locate">在地图上查看</button><button class="btn" id="returnlist">全部足迹</button></div>');
- $('locate').onclick=()=>{box.close();if(!visits.some(v=>matches(v.date,period)&&!v.transit))choosePeriod('');focusOn(r.x,r.y,Math.min(80,115/base))};
+ popup(r.name,'<p class="banner">'+esc(cn(r.c))+' · '+visits.filter(v=>!v.transit).length+'次到访</p>'+visits.map(x=>'<section class="visit"><strong style="color:'+(x.transit?'#a8bcd0':ink(x))+'">'+when(x.date)+(x.transit?' · 转机':'')+'</strong>'+(x.note?'<p>'+esc(x.note)+'</p>':'')+'</section>').join('')+'<div class="stack"><button class="btn gold" id="locate">在地图上查看</button><button class="btn" id="returnlist">全部足迹</button></div>');
+ $('locate').onclick=()=>{box.close();if(view==='wish'||!visits.some(v=>matches(v.date,period)&&!v.transit))choosePeriod('');zoomPlace(r)};
  $('returnlist').onclick=()=>list()
 }
-function country(c){const found=logs.filter(r=>r.c===c);if(found.length)list(found,cn(c));else toast(cn(c)+' · 还没有足迹')}
+function country(c){if(view==='wish'){let w=wishes.filter(r=>r.c===c);return w.length===1?wishDetail(w[0]):w.length?showWishes():toast(cn(c)+' · 暂无心愿')}const found=logs.filter(r=>r.c===c);if(found.length)list(found,cn(c));else toast(cn(c)+' · 还没有足迹')}
 function fitVisits(){
- let points=distinct(selection()).map(r=>project(r.x,r.y));
+ if(view==="wish")return home();
+ let points=shown().map(r=>project(r.x,r.y));
+ if(points.length===1)return zoomPlace(shown()[0]);
  if(!points.length){home();return}
  let xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),x=Math.min(...xs),y=Math.min(...ys),w=Math.max(...xs)-x,h=Math.max(...ys)-y;
- let z=Math.min((points.length>1?135:36)/base,80,Math.max(100,W-(W<760?116:250))/base/(w||.1),Math.max(85,H-150)/base/(h||.1));
+ let z=Math.min((points.length>1?185:36)/base,80,Math.max(100,W-(W<760?116:250))/base/(w||.1),Math.max(85,H-150)/base/(h||.1));
  if(z<=1){home();return}
  focusOn(...invert(x+w/2,y+h/2),z)
 }
-function choosePeriod(v){period=v;endPick();refresh(true);fitVisits()}
+function choosePeriod(v){view='been';period=v;endPick();refresh(true);fitVisits()}
 function selectYear(){
  popup('按年份查看','<div class="results" id="results"></div>');
  items(['',...years()].map(y=>({name:y?y+'年':'全部年份',sub:distinct(logs.filter(r=>r.date.startsWith(y))).length+' 个地点',has:y===activeYear(),year:y})),v=>{box.close();choosePeriod(v.year)})
 }
-function calendar(){
+function calendar(){yearBar();
+ $('months').classList.toggle('wishnav',view==='wish');
+ if(view==='wish'){
+  $('months').innerHTML='<button id="dreamList">'+icon('star',17)+'想去的地方 · '+wishes.length+'　查看清单</button>';
+  $('dreamList').onclick=showWishes;$('hint').textContent='点击薄荷绿区域查看心愿';return
+ }
+ $('hint').innerHTML=icon('pin',15)+'按最近到访年份着色 · 点击区域看历次记录';
  const yy=years(),y=activeYear(),heading=y||(yy.length===1?yy[0]:'历年'),opts=Array.from({length:12},(_,i)=>[monthKey(i+1),(i+1)+'月']);
  $('months').innerHTML='<button aria-label="按年份查看" data-period="years" aria-pressed="'+(!period.includes('-'))+'">'+heading+(yy.length>1?' ▾':'全年')+'</button>'+opts.map(([k,n])=>'<button data-period="'+k+'" aria-pressed="'+(period===k)+'" '+(!logs.some(v=>matches(v.date,k))?'disabled':'')+'>'+n+'</button>').join('');
  $('months').querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=b.dataset.period;if(k==='years')return yy.length>1?selectYear():choosePeriod('');choosePeriod(k===period?y:k)});
@@ -144,46 +188,141 @@ function pos(x,y){let [i,j]=project(x,y);return [W/2+dx+S*(i-180),H/2+dy+S*(j-78
 function ll(x,y){return invert(180+(x-W/2-dx)/S,78+(y-H/2-dy)/S)}
 function resize(skipDraw=false){if(W===map.clientWidth&&H===map.clientHeight&&S)return;let previous=base;W=map.clientWidth;H=map.clientHeight;base=Math.min((W-(W<760?12:86))/360,(H-(W<760?84:56))/157);dx*=base/previous;dy*=base/previous;
 let sky=$('sky'),ctx=sky.getContext('2d');sky.width=W*2;sky.height=H*2;ctx.scale(2,2);let seed=77,random=()=>((seed=(seed*16807)%2147483647)/2147483647);for(let i=0;i<W*H/1700;i++){let x=random()*W,y=random()*H,r=random();ctx.fillStyle='rgba(185,220,255,'+(.16+r*.45)+')';ctx.beginPath();ctx.arc(x,y,r*.86,0,7);ctx.fill();if(r>.976){ctx.fillRect(x-2,y-.25,4,.5);ctx.fillRect(x-.25,y-2,.5,4)}}if(skipDraw!==true)draw()}
-function draw(){$('worldview').textContent=Z>1.001?'世界地图':'聚焦足迹';S=base*Z;const cap=(n,m)=>Math.sign(n)*Math.min(Math.abs(n),Math.max(m,0));dx=cap(dx,180*S-W/2+W*.43*Math.min(Z-1,1));dy=cap(dy,78*S-H/2+H*.45*Math.min(Z-1,1));$('world').setAttribute('transform','translate('+(W/2+dx-S*180)+' '+(H/2+dy-S*78)+') scale('+S+')');
-$('minus').disabled=Z<=1;$('plus').disabled=Z>=85;
+const tones=['#ffebad','#ffbf62','#ff8754','#fa526b','#db80ff','#999aff','#68bef8','#80e0d7'];
+function dye(y){return tones[((+y-2023)%tones.length+tones.length)%tones.length]}
+const ink=r=>r.wish?'#6be4c4':dye(r.date.slice(0,4));
+function yearBar(){
+ let bar=$('yearBar');
+ if(view==='wish'){bar.innerHTML='<span class="wishKey">想去的区域 · '+wishes.length+'</span>';return}
+ let keys=['',...years().reverse()];
+ bar.innerHTML=keys.map(y=>'<button aria-pressed="'+(activeYear()===y)+'" data-y="'+y+'">'+(y?'<i style="background:'+dye(y)+'"></i>'+y:'全部')+'</button>').join('');
+ bar.querySelectorAll('button').forEach(b=>b.onclick=()=>choosePeriod(b.dataset.y===activeYear()?'':b.dataset.y))
+}
+const codesLocal={邢台:130500,大连:210200,银川:640100,中卫:640500,深圳:440300,香港:810000,上海:310000,杭州:330100,厦门:350200,丽江:530700,贵阳:520100,大理:532901,秦皇岛:130300,张家界:430800,长沙:430100,凤凰古城:433123,南京:320100,诸暨:330681,苏州:320500,湖州:330500,青岛:370200,广州:440100,顺德:440606,中山:442000,潮州:445100,汕头:440500,东莞:441900,九寨沟:513225,西双版纳:532800,三亚:460200,香格里拉:533401,普洱:530800,腾冲:530581,西藏:540000,桂林:450300,延吉:222401};
+const shapes={
+北海道:'139.8 42.6 140.3 42 140 41.5 141.15 41.8 140.4 42.3 141.4 42.6 143.2 41.95 143.8 42.8 145.7 43.3 145.2 43.6 145.3 44.3 144.3 44 143 44.5 141.9 45.5 141.55 44.5 141.65 43.4 140.4 43.36',
+关西:'134.3 35.6 135.4 35.65 135.5 35.25 136.1 35.62 136.48 35.28 136.3 34.7 135.9 33.5 135.45 33.47 135.1 34.1 135.46 34.64 134.4 34.75',
+西藏:'78.7 32.5 79.6 33.25 80.2 34.5 82.6 35.24 86.1 35.85 89.2 36.15 91.1 34.8 92.2 33.3 94.3 32.15 96.2 32.95 97.5 32.52 98.7 31.9 98.9 29.35 98.6 28.37 97.3 28.6 96.25 29.7 94.4 28.9 92.3 27.85 90.6 28.3 89.1 27.65 87.4 28.1 85.8 28.3 83.45 29.4 81.4 30.42 79.8 30.7',
+东非动物大迁徙:'34.75 -1.28 35.36 -1.41 35.2 -2.12 35.47 -2.96 34.98 -3.23 34.2 -2.57 33.96 -2.17 34.43 -2',
+济州岛:'126.17 33.31 126.29 33.21 126.56 33.24 126.85 33.32 126.95 33.49 126.72 33.55 126.45 33.5',
+巴厘岛:'114.43 -8.1 114.8 -8.21 115.2 -8.08 115.7 -8.34 115.54 -8.55 115.2 -8.76 114.98 -8.59 114.62 -8.4',
+普吉岛:'98.28 8.19 98.41 8.1 98.44 7.91 98.32 7.75 98.27 7.92',
+富国岛:'103.86 10.38 104.01 10.43 104.08 10.29 104.02 10.15 104.03 10 103.99 10.05 103.95 10.25',
+新加坡:'103.62 1.31 103.71 1.42 103.84 1.46 104 1.39 104.03 1.32 103.82 1.25',
+西双版纳:'99.95 22.14 100.35 22.6 100.8 22.38 101.3 22.48 101.7 22.23 101.48 21.87 101.72 21.33 101.32 21.15 101.1 21.58 100.52 21.45 100.1 21.7',
+三亚:'108.94 18.35 109.2 18.57 109.56 18.54 109.84 18.4 109.71 18.23 109.53 18.2 109.29 18.29',
+香港:'113.87 22.27 114.02 22.47 114.18 22.53 114.34 22.47 114.4 22.32 114.23 22.2 114 22.21',
+深圳:'113.77 22.49 113.79 22.79 114.03 22.76 114.18 22.82 114.55 22.68 114.53 22.53 114.27 22.57 114.13 22.53 113.98 22.5',
+广州:'113.08 23.03 113.1 23.38 113.26 23.65 113.54 23.79 113.89 23.58 113.86 23.23 113.52 23.07 113.56 22.77 113.4 22.96',
+杭州:'118.36 29.47 118.68 30.02 119.16 30.31 119.68 30.43 120.34 30.4 120.63 30.21 120.4 29.98 119.99 29.98 119.79 29.63 119.23 29.37 118.83 29.26',
+上海:'120.93 31.03 121.08 31.44 121.35 31.52 121.84 31.38 121.93 30.9 121.65 30.83 121.31 30.73',
+首尔:'126.77 37.57 126.89 37.49 127.01 37.44 127.18 37.55 127.11 37.7 126.96 37.66 126.9 37.6',
+阿布扎比:'54.2 24.47 54.34 24.55 54.64 24.56 54.85 24.34 54.51 24.21 54.3 24.32',
+迪拜:'55.02 25 55.21 25.16 55.32 25.34 55.6 25.25 55.68 25.04 55.4 24.89 55.11 24.87',
+东京:'138.95 35.8 139.33 35.86 139.79 35.81 139.92 35.7 139.76 35.56 139.46 35.62 139.22 35.66',
+大阪:'135.33 34.82 135.46 34.98 135.65 34.88 135.69 34.53 135.54 34.36 135.22 34.39 135.44 34.64'
+};
+const reach={中卫:[1.16,.48],银川:[.68,.34],邢台:[1.05,.41],长沙:[.74,.34],贵阳:[.49,.43],大连:[.54,.33],秦皇岛:[.48,.33],苏州:[.4,.43],湖州:[.49,.32],九寨沟:[.43,.32],丽江:[.63,.43],大理:[.27,.38],青岛:[.51,.4],张家界:[.61,.45],南京:[.37,.57],普洱:[.84,.68],香格里拉:[.53,.64],腾冲:[.4,.52],桂林:[.64,.62],顺德:[.15,.13],中山:[.18,.15],东莞:[.26,.19],潮州:[.23,.18],汕头:[.29,.14],熊本:[.14,.12],高千穗:[.14,.11],草千里:[.13,.1],天草:[.16,.14],福冈:[.19,.13],芽庄:[.11,.14],亚庇:[.1,.14]};
+const contours=new Map([
+["银川",[[[106.824,38.163],[106.555,38.264],[106.482,38.319],[106.602,38.393],[106.649,38.473],[106.663,38.601],[106.64,38.643],[106.587,38.656],[106.596,38.683],[106.477,38.708],[106.438,38.694],[106.438,38.72],[106.405,38.72],[106.398,38.753],[106.375,38.755],[106.383,38.771],[106.32,38.771],[106.312,38.788],[106.283,38.78],[106.23,38.814],[106.208,38.803],[106.138,38.819],[106.125,38.839],[106.051,38.868],[106.003,38.875],[105.936,38.804],[105.899,38.79],[105.908,38.737],[105.886,38.717],[105.895,38.694],[105.854,38.643],[105.874,38.593],[105.857,38.572],[105.863,38.526],[105.837,38.476],[105.851,38.444],[105.832,38.437],[105.836,38.39],[105.822,38.368],[105.866,38.297],[105.853,38.265],[105.967,38.224],[105.94,38.16],[105.966,38.146],[105.98,38.179],[106.042,38.176],[106.077,38.211],[106.079,38.183],[106.11,38.183],[106.127,38.145],[106.153,38.159],[106.218,38.131],[106.229,38.107],[106.211,38.066],[106.24,38.035],[106.239,38.045],[106.266,38.043],[106.259,38.008],[106.313,37.966],[106.305,37.943],[106.358,37.924],[106.359,37.887],[106.346,37.874],[106.29,37.871],[106.283,37.839],[106.303,37.815],[106.343,37.808],[106.392,37.759],[106.47,37.722],[106.545,37.668],[106.537,37.656],[106.774,37.637],[106.77,37.738],[106.832,37.761],[106.886,37.863],[106.835,37.859],[106.822,37.945],[106.782,37.94],[106.765,37.977],[106.762,38.003],[106.785,38.04],[106.831,38.034],[106.857,38.049],[106.816,38.113],[106.824,38.163]]]],
+["中卫",[[[106.411,36.519],[106.362,36.571],[106.456,36.56],[106.472,36.581],[106.433,36.635],[106.32,36.594],[106.257,36.619],[106.153,36.587],[106.072,36.759],[106.029,36.824],[105.971,36.849],[105.981,36.878],[105.935,36.933],[105.888,36.917],[105.908,36.89],[105.836,36.806],[105.746,36.815],[105.742,36.914],[105.849,36.98],[105.778,37.085],[105.683,37.127],[105.665,37.192],[105.561,37.218],[105.676,37.277],[105.713,37.187],[105.769,37.193],[105.735,37.289],[105.794,37.319],[105.941,37.321],[105.85,37.397],[105.884,37.393],[105.886,37.425],[105.984,37.452],[105.96,37.475],[106.075,37.528],[106.002,37.593],[106.025,37.613],[106.006,37.655],[105.934,37.669],[105.883,37.615],[105.901,37.738],[105.599,37.699],[105.315,37.702],[105.024,37.58],[104.42,37.512],[104.408,37.465],[104.287,37.428],[104.438,37.446],[104.466,37.42],[104.68,37.408],[104.668,37.356],[104.718,37.338],[104.624,37.298],[104.601,37.243],[104.626,37.206],[104.717,37.209],[104.776,37.247],[104.824,37.229],[104.965,37.032],[105.165,36.995],[105.179,36.892],[105.25,36.891],[105.341,36.765],[105.24,36.741],[105.201,36.702],[105.27,36.593],[105.249,36.547],[105.361,36.498],[105.405,36.358],[105.477,36.291],[105.457,36.236],[105.489,36.191],[105.588,36.237],[105.674,36.156],[105.759,36.179],[105.78,36.155],[105.757,36.136],[105.819,36.121],[105.886,36.216],[106.004,36.194],[105.968,36.292],[105.985,36.319],[106.197,36.342],[106.315,36.412],[106.312,36.48],[106.411,36.519]]]],
+["深圳",[[[114.356,22.766],[114.343,22.784],[114.348,22.809],[114.314,22.8],[114.285,22.808],[114.252,22.781],[114.229,22.813],[114.218,22.809],[114.207,22.79],[114.179,22.779],[114.216,22.736],[114.197,22.71],[114.197,22.682],[114.173,22.654],[114.154,22.661],[114.168,22.679],[114.145,22.714],[114.107,22.723],[114.098,22.747],[114.075,22.741],[114.049,22.757],[114.049,22.772],[114.003,22.764],[113.991,22.8],[113.975,22.798],[113.976,22.81],[113.938,22.833],[113.904,22.833],[113.935,22.841],[113.898,22.843],[113.891,22.862],[113.873,22.838],[113.842,22.834],[113.837,22.801],[113.8,22.784],[113.793,22.756],[113.762,22.737],[113.752,22.706],[113.782,22.626],[113.838,22.562],[113.835,22.54],[113.857,22.54],[113.863,22.476],[113.889,22.443],[113.947,22.477],[113.966,22.51],[114.057,22.5],[114.088,22.516],[114.094,22.534],[114.118,22.527],[114.153,22.539],[114.166,22.559],[114.223,22.553],[114.233,22.54],[114.305,22.569],[114.322,22.587],[114.389,22.603],[114.427,22.589],[114.468,22.533],[114.474,22.465],[114.49,22.444],[114.525,22.441],[114.549,22.466],[114.617,22.486],[114.628,22.509],[114.616,22.543],[114.575,22.556],[114.559,22.576],[114.603,22.639],[114.603,22.655],[114.514,22.655],[114.492,22.67],[114.432,22.661],[114.428,22.677],[114.445,22.692],[114.404,22.723],[114.423,22.76],[114.414,22.774],[114.396,22.777],[114.388,22.757],[114.356,22.766]],[[113.82,22.396],[113.814,22.419],[113.787,22.417],[113.82,22.396]]]],
+["上海",[[[121.154,31.277],[121.105,31.274],[121.087,31.292],[121.063,31.268],[121.069,31.149],[120.881,31.135],[120.858,31.109],[120.902,31.086],[120.911,31.011],[120.938,31.009],[120.952,31.03],[120.99,31.014],[121.005,30.909],[120.99,30.896],[121.022,30.875],[120.991,30.823],[121.014,30.836],[121.038,30.814],[121.067,30.849],[121.121,30.85],[121.137,30.83],[121.123,30.779],[121.218,30.785],[121.271,30.732],[121.275,30.677],[121.362,30.68],[121.517,30.775],[121.648,30.816],[121.904,30.814],[121.944,30.777],[121.97,30.789],[121.955,30.826],[121.994,30.863],[121.998,30.9],[121.963,31.047],[121.723,31.304],[121.603,31.373],[121.521,31.395],[121.405,31.487],[121.343,31.512],[121.255,31.478],[121.235,31.493],[121.147,31.444],[121.164,31.427],[121.146,31.421],[121.148,31.385],[121.107,31.365],[121.154,31.277]],[[121.975,31.617],[121.579,31.711],[121.431,31.769],[121.385,31.834],[121.31,31.873],[121.2,31.835],[121.118,31.759],[121.145,31.754],[121.372,31.553],[121.395,31.585],[121.434,31.59],[121.609,31.507],[121.845,31.432],[121.918,31.435],[121.992,31.477],[121.975,31.617]],[[121.779,31.31],[121.799,31.31],[121.796,31.346],[121.769,31.391],[121.586,31.455],[121.562,31.486],[121.509,31.49],[121.779,31.31]],[[121.802,31.357],[121.807,31.324],[121.853,31.292],[122.016,31.282],[122.098,31.256],[122.123,31.307],[121.817,31.381],[121.794,31.38],[121.802,31.357]],[[121.627,31.445],[121.614,31.471],[121.576,31.478],[121.627,31.445]],[[121.943,31.215],[121.96,31.159],[121.996,31.161],[122.009,31.221],[121.957,31.23],[121.943,31.215]],[[121.883,31.241],[121.922,31.197],[121.924,31.234],[121.883,31.241]]]],
+["杭州",[[[120.655,30.225],[120.722,30.286],[120.698,30.375],[120.46,30.383],[120.414,30.318],[120.378,30.345],[120.4,30.384],[120.344,30.368],[120.306,30.396],[120.341,30.442],[120.315,30.522],[120.2,30.515],[120.15,30.468],[120.068,30.497],[120.065,30.43],[119.965,30.432],[119.712,30.567],[119.709,30.434],[119.668,30.399],[119.633,30.395],[119.649,30.443],[119.566,30.443],[119.376,30.355],[119.327,30.372],[119.247,30.341],[119.225,30.289],[119.09,30.324],[119.057,30.304],[118.954,30.36],[118.879,30.312],[118.882,30.247],[118.929,30.202],[118.846,30.156],[118.897,30.148],[118.869,30.101],[118.903,30.029],[118.895,29.938],[118.841,29.94],[118.841,29.891],[118.754,29.844],[118.746,29.74],[118.647,29.643],[118.574,29.638],[118.5,29.574],[118.495,29.518],[118.383,29.51],[118.346,29.465],[118.465,29.36],[118.601,29.328],[118.636,29.267],[118.607,29.268],[118.629,29.192],[118.715,29.19],[118.9,29.333],[118.962,29.296],[119.003,29.208],[119.126,29.237],[119.19,29.205],[119.2,29.29],[119.261,29.248],[119.323,29.285],[119.349,29.32],[119.328,29.397],[119.382,29.432],[119.406,29.4],[119.439,29.424],[119.48,29.333],[119.536,29.373],[119.616,29.368],[119.642,29.433],[119.71,29.434],[119.746,29.518],[119.723,29.543],[119.764,29.557],[119.791,29.655],[119.835,29.682],[119.973,29.673],[119.92,29.7],[119.891,29.763],[120.011,29.757],[120.038,29.823],[120.096,29.817],[120.166,29.917],[120.315,29.929],[120.364,29.979],[120.334,30.095],[120.289,30.101],[120.303,30.133],[120.385,30.157],[120.447,30.135],[120.484,30.172],[120.593,30.147],[120.655,30.225]]]],
+["厦门",[[[118.049,24.418],[118.052,24.445],[118.065,24.464],[118.085,24.53],[118.121,24.57],[118.15,24.584],[118.169,24.559],[118.243,24.512],[118.375,24.536],[118.377,24.562],[118.363,24.568],[118.374,24.576],[118.356,24.576],[118.342,24.592],[118.341,24.607],[118.332,24.598],[118.33,24.605],[118.344,24.621],[118.343,24.642],[118.352,24.664],[118.322,24.692],[118.337,24.718],[118.317,24.749],[118.335,24.752],[118.337,24.771],[118.345,24.772],[118.323,24.784],[118.326,24.798],[118.312,24.805],[118.301,24.826],[118.284,24.832],[118.232,24.826],[118.226,24.851],[118.197,24.866],[118.197,24.88],[118.204,24.882],[118.195,24.893],[118.138,24.895],[118.078,24.854],[118.072,24.874],[118.059,24.866],[118.042,24.883],[118.037,24.9],[118.016,24.902],[118.009,24.893],[117.997,24.9],[117.99,24.893],[118.014,24.88],[117.997,24.877],[117.991,24.867],[117.999,24.86],[117.971,24.848],[117.958,24.868],[117.936,24.866],[117.918,24.88],[117.913,24.87],[117.94,24.845],[117.963,24.841],[117.961,24.788],[117.941,24.743],[117.965,24.671],[117.958,24.666],[117.955,24.649],[117.93,24.633],[117.921,24.614],[117.892,24.612],[117.893,24.598],[117.886,24.59],[117.914,24.569],[117.912,24.533],[117.931,24.527],[117.938,24.513],[117.959,24.501],[117.962,24.48],[117.957,24.459],[117.964,24.444],[118.006,24.419],[118.049,24.418]],[[118.204,24.505],[118.202,24.526],[118.192,24.537],[118.156,24.548],[118.143,24.562],[118.112,24.555],[118.089,24.533],[118.07,24.455],[118.089,24.431],[118.143,24.421],[118.199,24.468],[118.207,24.481],[118.204,24.505]],[[118.379,24.556],[118.395,24.554],[118.385,24.56],[118.379,24.556]],[[118.071,24.435],[118.078,24.439],[118.075,24.447],[118.062,24.453],[118.057,24.445],[118.071,24.435]]]],
+["贵阳",[[[107.053,26.779],[107.075,26.803],[107.131,26.82],[107.217,26.812],[107.255,26.792],[107.277,26.845],[107.236,26.997],[107.198,27.008],[107.192,27.027],[107.167,27.026],[107.191,27.115],[107.182,27.151],[107.255,27.175],[107.262,27.207],[107.237,27.241],[107.138,27.245],[107.203,27.318],[107.201,27.356],[107.099,27.322],[107.006,27.355],[106.9,27.263],[106.841,27.322],[106.821,27.324],[106.795,27.313],[106.794,27.272],[106.745,27.218],[106.737,27.227],[106.754,27.247],[106.735,27.256],[106.715,27.309],[106.633,27.302],[106.587,27.251],[106.452,27.19],[106.44,27.162],[106.414,27.149],[106.4,27.092],[106.414,27.041],[106.444,27.01],[106.383,26.977],[106.346,26.886],[106.301,26.896],[106.263,26.858],[106.223,26.891],[106.14,26.847],[106.126,26.804],[106.173,26.768],[106.173,26.682],[106.125,26.658],[106.187,26.588],[106.186,26.552],[106.227,26.538],[106.28,26.555],[106.32,26.532],[106.323,26.489],[106.353,26.474],[106.327,26.452],[106.398,26.44],[106.444,26.458],[106.451,26.423],[106.498,26.38],[106.563,26.376],[106.555,26.327],[106.522,26.316],[106.487,26.274],[106.516,26.243],[106.501,26.224],[106.617,26.226],[106.635,26.244],[106.629,26.27],[106.688,26.292],[106.723,26.277],[106.742,26.288],[106.759,26.262],[106.795,26.269],[106.798,26.223],[106.847,26.184],[106.888,26.219],[106.858,26.24],[106.886,26.272],[106.867,26.294],[106.877,26.31],[106.785,26.313],[106.826,26.348],[106.836,26.383],[106.779,26.374],[106.757,26.392],[106.829,26.453],[106.805,26.481],[106.842,26.512],[106.841,26.567],[106.916,26.597],[106.912,26.613],[106.871,26.627],[106.962,26.647],[106.95,26.679],[106.975,26.693],[106.965,26.721],[106.982,26.726],[106.968,26.74],[107.053,26.779]]]],
+["长沙",[[[112.652,28.488],[112.582,28.399],[112.571,28.325],[112.318,28.285],[112.238,28.21],[112.116,28.272],[112.01,28.244],[111.938,28.187],[111.899,28.1],[111.927,28.067],[111.9,27.981],[111.951,27.987],[112,27.908],[112.105,27.894],[112.198,27.97],[112.41,27.962],[112.413,28.041],[112.475,28.06],[112.648,27.88],[112.655,27.941],[112.732,27.918],[112.772,28.035],[112.808,28.033],[112.779,28.072],[112.816,28.072],[112.888,27.974],[112.94,27.983],[112.939,28.019],[113.003,27.965],[113.074,28.01],[113.128,27.913],[113.167,28.012],[113.255,28.019],[113.275,27.863],[113.409,27.856],[113.424,27.898],[113.568,27.965],[113.577,27.899],[113.699,27.87],[113.862,28.004],[113.9,27.988],[113.963,28.04],[114.027,28.032],[114.047,28.058],[113.994,28.164],[114.105,28.182],[114.261,28.352],[114.255,28.394],[114.172,28.433],[114.218,28.485],[114.087,28.556],[113.856,28.532],[113.815,28.465],[113.705,28.422],[113.578,28.535],[113.507,28.537],[113.461,28.597],[113.424,28.579],[113.425,28.636],[113.32,28.616],[113.234,28.662],[113.183,28.599],[113.201,28.556],[113.154,28.471],[113.075,28.524],[112.988,28.46],[112.961,28.477],[112.979,28.523],[112.87,28.501],[112.792,28.523],[112.808,28.56],[112.652,28.488]]]],
+["南京",[[[119.086,32.241],[119.037,32.26],[119.042,32.333],[119.027,32.351],[119.044,32.365],[119.02,32.378],[119.039,32.385],[119.023,32.391],[119.016,32.413],[119.029,32.429],[119.024,32.456],[119.067,32.462],[119.041,32.515],[118.98,32.504],[118.937,32.558],[118.888,32.555],[118.908,32.592],[118.845,32.567],[118.82,32.583],[118.821,32.604],[118.785,32.582],[118.763,32.604],[118.735,32.589],[118.719,32.614],[118.698,32.606],[118.701,32.589],[118.689,32.605],[118.69,32.589],[118.654,32.598],[118.633,32.578],[118.598,32.601],[118.57,32.586],[118.564,32.564],[118.606,32.54],[118.605,32.523],[118.617,32.516],[118.592,32.5],[118.593,32.479],[118.628,32.468],[118.691,32.472],[118.679,32.394],[118.702,32.38],[118.693,32.352],[118.707,32.332],[118.658,32.303],[118.671,32.286],[118.66,32.263],[118.676,32.254],[118.644,32.21],[118.594,32.195],[118.51,32.194],[118.496,32.177],[118.507,32.138],[118.495,32.133],[118.499,32.12],[118.415,32.087],[118.385,32.061],[118.394,32.048],[118.387,32.03],[118.402,32.019],[118.39,32.012],[118.389,31.985],[118.376,31.98],[118.363,31.932],[118.472,31.88],[118.468,31.857],[118.505,31.842],[118.482,31.778],[118.545,31.762],[118.522,31.743],[118.555,31.728],[118.572,31.746],[118.627,31.759],[118.642,31.758],[118.654,31.73],[118.685,31.725],[118.698,31.709],[118.643,31.671],[118.645,31.647],[118.658,31.641],[118.712,31.642],[118.725,31.627],[118.748,31.675],[118.774,31.683],[118.798,31.669],[118.783,31.657],[118.803,31.619],[118.833,31.631],[118.869,31.611],[118.862,31.593],[118.877,31.59],[118.882,31.565],[118.874,31.532],[118.886,31.528],[118.87,31.422],[118.851,31.393],[118.811,31.371],[118.768,31.364],[118.765,31.388],[118.755,31.385],[118.721,31.322],[118.72,31.295],[118.7,31.3],[118.761,31.278],[118.795,31.229],[118.915,31.244],[118.991,31.23],[119.019,31.242],[119.105,31.235],[119.113,31.258],[119.15,31.277],[119.158,31.295],[119.195,31.309],[119.198,31.331],[119.218,31.349],[119.174,31.381],[119.164,31.441],[119.141,31.449],[119.153,31.493],[119.184,31.5],[119.198,31.522],[119.199,31.53],[119.18,31.528],[119.181,31.538],[119.216,31.57],[119.233,31.632],[119.212,31.628],[119.205,31.647],[119.187,31.649],[119.186,31.694],[119.158,31.699],[119.077,31.784],[119.042,31.788],[118.98,31.765],[118.983,31.783],[119.008,31.792],[118.97,31.826],[118.98,31.842],[119.026,31.846],[119.067,31.868],[119.095,31.861],[119.117,31.893],[119.101,31.936],[119.047,31.936],[119.029,31.95],[119.047,31.969],[119.108,31.966],[119.121,31.978],[119.112,32],[119.092,32.004],[119.087,32.053],[119.1,32.089],[119.08,32.107],[119.058,32.102],[119.009,32.116],[119.009,32.125],[119.039,32.157],[119.058,32.156],[119.049,32.164],[119.076,32.162],[119.079,32.179],[119.137,32.193],[119.199,32.186],[119.242,32.216],[119.154,32.244],[119.086,32.241]],[[118.857,31.506],[118.861,31.522],[118.846,31.506],[118.857,31.506]]]],
+["诸暨",[[[120.47,29.495],[120.478,29.512],[120.517,29.532],[120.499,29.59],[120.522,29.606],[120.512,29.651],[120.526,29.684],[120.536,29.686],[120.53,29.702],[120.539,29.716],[120.514,29.744],[120.51,29.792],[120.503,29.794],[120.538,29.847],[120.496,29.862],[120.488,29.88],[120.462,29.893],[120.448,29.922],[120.412,29.923],[120.415,29.938],[120.398,29.95],[120.394,29.977],[120.375,29.982],[120.346,29.974],[120.314,29.928],[120.291,29.936],[120.274,29.92],[120.255,29.944],[120.249,29.936],[120.222,29.942],[120.201,29.931],[120.205,29.923],[120.187,29.905],[120.166,29.917],[120.15,29.905],[120.145,29.874],[120.11,29.846],[120.096,29.817],[120.077,29.828],[120.037,29.822],[120.03,29.771],[120.011,29.757],[119.992,29.753],[119.975,29.766],[119.927,29.744],[119.89,29.763],[119.92,29.7],[119.932,29.697],[119.938,29.707],[119.969,29.694],[119.991,29.654],[120.022,29.648],[120.03,29.669],[120.037,29.664],[120.024,29.644],[120.046,29.628],[120.019,29.618],[120.006,29.574],[120.041,29.57],[120.059,29.543],[120.092,29.533],[120.087,29.516],[120.076,29.514],[120.078,29.505],[120.103,29.507],[120.127,29.494],[120.139,29.508],[120.17,29.52],[120.187,29.549],[120.201,29.549],[120.211,29.538],[120.208,29.527],[120.242,29.512],[120.251,29.496],[120.276,29.497],[120.282,29.486],[120.268,29.48],[120.261,29.461],[120.281,29.436],[120.261,29.39],[120.29,29.356],[120.325,29.38],[120.344,29.41],[120.373,29.415],[120.368,29.447],[120.388,29.457],[120.41,29.451],[120.428,29.477],[120.461,29.485],[120.47,29.495]]]],
+["广州",[[[113.3,22.877],[113.314,22.828],[113.393,22.81],[113.357,22.793],[113.365,22.773],[113.468,22.729],[113.541,22.666],[113.533,22.655],[113.562,22.608],[113.621,22.58],[113.652,22.516],[113.738,22.528],[113.717,22.645],[113.685,22.718],[113.571,22.853],[113.574,22.892],[113.529,22.983],[113.523,23.037],[113.556,23.081],[113.724,23.141],[113.841,23.116],[113.85,23.149],[113.901,23.173],[113.884,23.193],[113.904,23.213],[113.895,23.254],[113.877,23.266],[113.896,23.345],[113.939,23.343],[113.959,23.333],[113.958,23.315],[113.997,23.297],[113.984,23.333],[114.001,23.347],[113.981,23.378],[114,23.397],[113.984,23.408],[113.988,23.431],[113.953,23.443],[113.955,23.466],[113.982,23.472],[113.933,23.48],[113.947,23.493],[113.912,23.504],[113.853,23.571],[113.86,23.61],[113.814,23.629],[113.828,23.646],[113.819,23.656],[113.887,23.688],[113.92,23.729],[113.973,23.739],[113.976,23.757],[114.013,23.778],[114.023,23.752],[114.06,23.776],[114.037,23.794],[114.058,23.847],[114.033,23.92],[114.009,23.933],[113.865,23.929],[113.788,23.902],[113.758,23.857],[113.714,23.863],[113.719,23.821],[113.652,23.82],[113.617,23.788],[113.638,23.705],[113.599,23.663],[113.559,23.701],[113.481,23.684],[113.442,23.727],[113.378,23.732],[113.328,23.645],[113.289,23.644],[113.299,23.637],[113.282,23.609],[113.24,23.606],[113.246,23.588],[113.228,23.594],[113.202,23.577],[113.213,23.54],[113.192,23.515],[113.115,23.51],[113.056,23.472],[112.975,23.463],[112.959,23.43],[112.989,23.443],[113.001,23.406],[112.981,23.38],[112.987,23.358],[113.018,23.341],[113.043,23.351],[113.023,23.325],[113.051,23.278],[113.047,23.25],[113.08,23.25],[113.072,23.284],[113.106,23.29],[113.128,23.315],[113.178,23.271],[113.177,23.221],[113.209,23.192],[113.187,23.148],[113.213,23.141],[113.203,23.12],[113.216,23.097],[113.178,23.07],[113.212,23.043],[113.256,23.044],[113.25,22.973],[113.296,22.938],[113.277,22.895],[113.3,22.877]]]],
+["顺德",[[[113.062,22.798],[113.075,22.778],[113.087,22.718],[113.099,22.7],[113.113,22.702],[113.161,22.674],[113.177,22.679],[113.174,22.685],[113.189,22.674],[113.201,22.676],[113.204,22.697],[113.222,22.712],[113.239,22.744],[113.248,22.745],[113.267,22.725],[113.285,22.739],[113.301,22.736],[113.329,22.741],[113.33,22.751],[113.365,22.773],[113.357,22.793],[113.375,22.795],[113.393,22.81],[113.376,22.822],[113.336,22.818],[113.312,22.83],[113.31,22.851],[113.297,22.858],[113.301,22.877],[113.277,22.895],[113.279,22.901],[113.286,22.901],[113.282,22.927],[113.298,22.934],[113.296,22.938],[113.282,22.953],[113.267,22.955],[113.25,22.978],[113.232,22.981],[113.22,23.005],[113.2,23.008],[113.189,23.004],[113.176,22.989],[113.168,22.994],[113.163,22.983],[113.145,22.986],[113.131,22.975],[113.114,22.972],[113.077,22.98],[113.052,22.976],[113.053,22.961],[113.061,22.952],[113.067,22.952],[113.068,22.936],[113.049,22.932],[113.044,22.926],[113.057,22.912],[113.046,22.895],[113.05,22.887],[113.023,22.88],[113.014,22.884],[113.017,22.878],[113.009,22.87],[113.026,22.842],[113.043,22.836],[113.068,22.814],[113.062,22.798]]]],
+["三亚",[[[108.932,18.335],[108.956,18.307],[109.007,18.323],[109.108,18.324],[109.139,18.268],[109.288,18.265],[109.356,18.215],[109.441,18.199],[109.463,18.177],[109.527,18.169],[109.562,18.144],[109.638,18.172],[109.726,18.178],[109.75,18.193],[109.783,18.338],[109.805,18.348],[109.785,18.427],[109.81,18.459],[109.781,18.511],[109.725,18.493],[109.711,18.426],[109.666,18.391],[109.54,18.397],[109.516,18.429],[109.537,18.491],[109.535,18.531],[109.506,18.551],[109.423,18.575],[109.405,18.623],[109.333,18.575],[109.313,18.517],[109.247,18.559],[109.204,18.554],[109.185,18.507],[109.195,18.469],[109.073,18.452],[109.015,18.423],[108.932,18.335]]]],
+["西藏",[[[94.759,32.529],[93.516,32.476],[90.367,33.281],[89.635,34.049],[89.868,34.811],[89.451,35.224],[89.802,35.848],[89.405,36.017],[89.688,36.091],[88.379,36.483],[86.393,36.207],[85.949,35.779],[84.181,35.36],[82.469,35.717],[81.675,35.234],[80.42,35.442],[79.801,34.479],[79.039,34.422],[78.662,34.087],[79.276,32.543],[78.971,32.332],[78.742,32.704],[78.396,32.531],[79.097,30.992],[79.691,30.971],[81.132,30.016],[81.419,30.42],[82.105,30.346],[83.596,29.174],[84.095,29.295],[84.483,28.735],[85.18,28.642],[85.125,28.333],[85.717,28.38],[86.002,27.907],[86.191,28.167],[87.228,27.813],[88.764,28.068],[88.988,27.209],[89.79,28.241],[91.078,27.847],[91.465,28.003],[91.585,27.54],[92.065,27.391],[92.109,26.855],[93.817,27.025],[94.277,27.581],[95.832,28.295],[97.093,27.738],[97.57,28.542],[98.139,28.142],[98.281,28.394],[98.4,28.105],[98.712,28.229],[98.631,28.973],[98.972,28.834],[99.068,29.931],[98.602,31.192],[98.887,31.375],[98.219,32.342],[97.346,32.562],[97.309,32.077],[96.734,32.026],[96.775,31.674],[96.254,31.93],[96.16,31.601],[95.512,31.751],[95.218,32.397],[94.759,32.529]]]],
+["桂林",[[[110.282,25.965],[110.246,25.969],[110.245,26.022],[110.197,26.068],[110.156,26.019],[110.095,26.022],[110.065,26.05],[110.099,26.169],[110.042,26.162],[109.966,26.196],[109.907,26.145],[109.871,26.033],[109.815,26.041],[109.792,26.017],[109.826,25.911],[109.813,25.88],[109.731,25.853],[109.72,25.806],[109.803,25.738],[109.783,25.684],[109.815,25.655],[109.741,25.585],[109.781,25.491],[109.746,25.294],[109.638,25.121],[109.665,25.087],[109.652,24.989],[109.619,24.971],[109.619,24.838],[109.674,24.85],[109.807,24.813],[109.837,24.832],[109.889,24.81],[109.905,24.758],[109.94,24.779],[109.938,24.718],[109.984,24.71],[109.995,24.674],[110.032,24.66],[110.066,24.685],[110.096,24.647],[110.17,24.648],[110.153,24.622],[110.172,24.549],[110.133,24.525],[110.119,24.45],[110.203,24.45],[110.199,24.348],[110.267,24.357],[110.268,24.304],[110.331,24.298],[110.424,24.339],[110.482,24.313],[110.469,24.357],[110.506,24.346],[110.55,24.405],[110.555,24.366],[110.622,24.394],[110.786,24.316],[110.811,24.383],[110.844,24.386],[110.883,24.259],[110.946,24.336],[110.977,24.295],[111.024,24.348],[110.962,24.371],[110.993,24.377],[111.045,24.494],[110.983,24.57],[110.989,24.626],[111.17,24.777],[111.17,24.874],[111.16,24.901],[111.114,24.898],[111.097,24.941],[110.979,24.915],[110.992,24.959],[110.955,25.017],[110.961,25.078],[111.003,25.166],[111.113,25.217],[111.103,25.285],[111.292,25.436],[111.343,25.603],[111.31,25.645],[111.309,25.72],[111.44,25.77],[111.428,25.836],[111.492,25.869],[111.341,25.907],[111.292,25.854],[111.252,25.865],[111.19,25.953],[111.214,26.02],[111.267,26.056],[111.245,26.078],[111.293,26.252],[111.213,26.269],[111.207,26.308],[111.04,26.324],[110.975,26.386],[110.925,26.319],[110.93,26.256],[110.916,26.276],[110.759,26.249],[110.735,26.271],[110.742,26.314],[110.709,26.293],[110.612,26.334],[110.555,26.286],[110.518,26.187],[110.438,26.154],[110.373,26.089],[110.326,25.976],[110.282,25.965]]]]
+]),pending=new Set(contours.keys());
+function footprint(r){
+ if(r.wish&&(r.category==='国家'||r.name==='南极')&&polys[r.c])return polys[r.c].flat();
+ if(contours.has(r.name))return contours.get(r.name);
+ if(Object.hasOwn(shapes,r.name)){
+  let s=shapes[r.name].split(' ').map(Number);return [s.reduce((a,v,i)=>{if(!(i%2))a.push([v,s[i+1]]);return a},[])]
+ }
+ let [w,h]=Object.hasOwn(reach,r.name)?reach[r.name]:[.24,.19];
+ const pts=[[-1,.2],[-.64,.42],[-.58,.81],[-.04,1],[.25,.68],[.58,.86],[.94,.31],[.79,-.16],[1,-.36],[.37,-.88],[-.1,-.76],[-.34,-1],[-.91,-.54]];
+ let flip=r.name.charCodeAt(0)%2===0?1:-1;
+ return [pts.map(([x,y])=>[r.x+x*w*flip,r.y+y*h])]
+}
+function zoomPlace(r){
+ let a=footprint(r).flat().map(pt=>project(...pt)),x=a.map(p=>p[0]),y=a.map(p=>p[1]),w=Math.max(...x)-Math.min(...x),h=Math.max(...y)-Math.min(...y);
+ if(w>260)return home();
+ focusOn(...invert((Math.max(...x)+Math.min(...x))/2,(Math.max(...y)+Math.min(...y))/2),Math.max(1,Math.min(260,360/base,W*.56/base/(w||1),H*.53/base/(h||1))))
+}
+let detailClock;
+function enhance(list){
+ clearTimeout(detailClock);
+ if(S<22)return;
+ detailClock=setTimeout(async()=>{
+  let names=list.map(v=>v.r.name).filter(n=>Object.hasOwn(codesLocal,n)&&!pending.has(n));
+  async function next(){
+   while(names.length){
+    let n=names.shift();if(pending.has(n))continue;
+    pending.add(n);
+    try{
+     const res=await fetch('https://geo.datav.aliyun.com/areas_v3/bound/'+codesLocal[n]+'.json',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(7500)});
+     if(!res.ok)continue;
+     let f=(await res.json()).features.find(t=>+t.properties.adcode===codesLocal[n]),g=f.geometry;
+     let rings=g.type==='MultiPolygon'?g.coordinates.flat():g.type==='Polygon'?g.coordinates:[];
+     if(!rings.length||rings.length>5000||rings.some(t=>t.length<3||t.some(([x,y])=>!Number.isFinite(x)||!Number.isFinite(y)||Math.abs(x)>180||Math.abs(y)>90)))continue;
+     contours.set(n,rings);draw()
+    }catch{}
+   }
+  }
+  await Promise.all([next(),next(),next()])
+ },350)
+}
+function paint(r){
+ const color=ink(r),rings=footprint(r),d=rings.map(t=>line(t)+'Z').join('');
+ const wide=r.wish&&(r.category==='国家'&&r.c!=='SG'||['南极','西藏','关西','北海道'].includes(r.name));
+ const weight=wide?1.2:Math.max(1.15,Math.min(4.6,5-S*.25));
+ return '<path class="areaFill" data-id="'+r.id+'" data-year="'+r.date.slice(0,4)+'" fill="'+color+'" stroke="'+(S>65&&!wide?'#132840':color)+'" stroke-width="'+weight+'" fill-opacity="'+(wide?.61:.86)+'" vector-effect="non-scaling-stroke" stroke-linejoin="round" fill-rule="evenodd" d="'+d+'"/>'
+}
+
+function draw(){$('worldview').textContent=Z>1.001?'世界地图':view==='wish'?'心愿清单':'聚焦足迹';S=base*Z;const cap=(n,m)=>Math.sign(n)*Math.min(Math.abs(n),Math.max(m,0));dx=cap(dx,180*S-W/2+W*.43*Math.min(Z-1,1));dy=cap(dy,78*S-H/2+H*.45*Math.min(Z-1,1));$('world').setAttribute('transform','translate('+(W/2+dx-S*180)+' '+(H/2+dy-S*78)+') scale('+S+')');
+$('minus').disabled=Z<=1;$('plus').disabled=Z>=260;
 for(let c in micro){let r=Z>4?2.4:Z>1.8?1.5:1.05;micro[c].setAttribute('r',r/S);micro[c].style.opacity=Z>2?1:.65}
 let labels='',pins='',taken=[];let mobile=W<760;
 function label(x,y,t,klass,size=13,force=false){if(x<0||y<0||x>W||y>H)return;let len=Array.from(t).length*(size+2)/2+3;if(!force&&taken.some(([a,b,l])=>Math.abs(a-x)<len+l&&Math.abs(b-y)<size+7))return;taken.push([x,y,len]);labels+='<text x="'+x+'" y="'+y+'" class="'+klass+'" font-size="'+size+'" dy=".35em">'+esc(t)+'</text>'}
 const visitCount=new Map();for(const t of selection())if(!t.transit){let key=t.c+'|'+t.name;visitCount.set(key,(visitCount.get(key)||0)+1)}
 let dots=[],paths='',marks='',visible=[],seen=new Set(),candidates='';
+let regions=shown().slice().sort((a,b)=>(a.category==='地区'?0:1)-(b.category==='地区'?0:1));
+$('territories').innerHTML=regions.map(paint).join('');
+
 let k=mobile&&Z<2?.77:1;
-for(const r of distinct(selection())){
+for(const r of shown()){
  if(r.kind!=='place')continue;
  seen.add(r.c+'|'+r.name);
  let [x,y]=pos(r.x,r.y);
  if(x<-10||y<-10||x>W+10||y>H+10)continue;
  visible.push({r,x,y});
 }
-function free(x,y,l,h=17){return x>l+3&&x<W-l-3&&y>9&&y<H-12&&!taken.some(([a,b,m])=>Math.abs(x-a)<l+m&&Math.abs(y-b)<h)}
-for(const {r,x,y} of visible){
- let u=x,v=y;
- const fits=(u,v)=>!dots.some(t=>Math.hypot(u-t.u,v-t.v)<15*k);
- if(!fits(u,v)){
-  let found=false;
-  for(let ring=1;ring<=3&&!found;ring++)for(let n=0;n<8*ring;n++){
-   let a=(n/(8*ring)*2-.13)*Math.PI,xx=x+ring*16*k*Math.cos(a),yy=y+ring*16*k*Math.sin(a);
-   if(xx<7||xx>W-7||yy<7||yy>H-7||!fits(xx,yy))continue;
-   u=xx;v=yy;found=true;break;
-  }
-  if(found)paths+='<path d="M'+x+' '+y+'L'+u+' '+v+'" stroke="#ffd180" stroke-opacity=".8" stroke-width="1"/>';
- }
- dots.push({u,v,r});taken.push([u,v,9*k]);
+function free(x,y,l,h=17){return x>l+3&&x<W-l-3&&y>52&&y<H-49&&!taken.some(([a,b,m])=>Math.abs(x-a)<l+m&&Math.abs(y-b)<h)}
+enhance(visible);
+for(let {x:u,y:v,r} of visible){
+ dots.push({u,v,r});taken.push([u,v,S<9?3:6])
 }
 for(let {u,v,r} of dots){
- let count=visitCount.get(r.c+'|'+r.name)||1;let text=(r.name.length>10?r.name.slice(0,9)+'…':r.name)+(count>1?' ×'+count:''),sz=mobile?12:14,len=sz*text.length/2+4;
- let off=len+12,tag='';
- for(let [a,b] of [[-off,0],[off,0],[0,-19],[0,19],[-off,-15],[off,-15],[-off,15],[off,15],[-off,-24],[off,-24],[-off,24],[off,24],[0,-35],[0,35],[-off,-40],[off,-40],[-off,40],[off,40],[0,-54],[0,54],[-off-20,-24],[off+20,-24],[-off-20,24],[off+20,24]]){
-  if(!free(u+a,v+b,len,16))continue;
-  if(Math.abs(b)>30||Math.abs(a)>off)paths+='<path d="M'+u+' '+v+'L'+(u+a)+' '+(v+b)+'" stroke="#ffd180" stroke-opacity=".7" stroke-width="1"/>';
-  taken.push([u+a,v+b,len]);
-  tag='<text x="'+a+'" y="'+b+'" font-size="'+sz+'" text-anchor="middle" dy=".35em" class="cityLabel">'+esc(text)+'</text>';break;
+ let count=r.wish?1:visitCount.get(r.c+'|'+r.name)||1;let text=(r.name.length>10?r.name.slice(0,9)+'…':r.name)+(count>1?' ×'+count:''),sz=mobile?12:14,len=sz*text.length/2+4;
+ let off=len+(mobile?7:14),tag='';
+ if(S>80&&u>len+5&&u<W-len-5&&v>52&&v<H-49&&!taken.some(([x,y,m])=>m>8&&Math.abs(x-u)<len+m&&Math.abs(y-v)<18)){
+  tag='<text x="0" y="0" font-size="'+sz+'" text-anchor="middle" dy=".35em" class="cityLabel" style="fill:#fff">'+esc(text)+'</text>';taken.push([u,v,len])
  }
- marks+='<g class="mark" data-id="'+r.id+'" transform="translate('+u+' '+v+')">'+tag+'<g transform="scale('+k+')"><circle r="18" fill="url(#flare)" pointer-events="none"/><circle r="7.5" stroke="#ffcf69" stroke-opacity=".76" fill="#de7d15" fill-opacity=".35"/><circle r="4.25" fill="#ffbc49" stroke="#fff2be" stroke-width="1.35"/><circle r="1.9" fill="#fff8de"/></g></g>';
+ if(!tag)
+ for(let [a,b] of [[-off,0],[off,0],[0,-19],[0,19],[-off,-15],[off,-15],[-off,15],[off,15],[-off,-24],[off,-24],[-off,24],[off,24],[0,-35],[0,35],[-off,-40],[off,-40],[-off,40],[off,40],[0,-54],[0,54],[-off-20,-24],[off+20,-24],[-off-20,24],[off+20,24]]){
+  if(!free(u+a,v+b,len,17)||mobile&&S<7&&Math.abs(b)>28)continue;
+  if(Math.abs(b)>13||Math.abs(a)>off)paths+='<path d="M'+u+' '+v+'L'+(u+a)+' '+(v+b)+'" stroke="'+ink(r)+'" stroke-opacity=".6" pointer-events="none" stroke-width="1"/>';
+  taken.push([u+a,v+b,len]);
+  tag='<text x="'+a+'" y="'+b+'" font-size="'+sz+'" text-anchor="middle" dy=".35em" class="cityLabel" style="fill:'+(r.wish?'#9bf5db':r.date.startsWith('2026')?'#ff8997':ink(r))+'" >'+esc(text)+'</text>';break;
+ }
+ if(tag)marks+='<g class="mark" data-id="'+r.id+'" transform="translate('+u+' '+v+')">'+tag+'</g>';
 }
 if(Z<2.15){
  for(let [x,y,t] of continent)if(!mobile||t!=='南极洲')label(...pos(x,y),t,'continent',mobile?10:14);
@@ -193,7 +332,7 @@ if(Z<2.15){
 }
 $('texts').innerHTML=labels;$('pins').innerHTML=paths+candidates+marks}
 
-function scaleTo(n,x=W/2,y=H/2){let z=Math.max(1,Math.min(85,n)),f=z/Z;dx=(dx+W/2-x)*f+x-W/2;dy=(dy+H/2-y)*f+y-H/2;Z=z;draw()}
+function scaleTo(n,x=W/2,y=H/2){let z=Math.max(1,Math.min(260,n)),f=z/Z;dx=(dx+W/2-x)*f+x-W/2;dy=(dy+H/2-y)*f+y-H/2;Z=z;draw()}
 function home(){Z=1;dx=dy=0;draw()}
 function focusOn(x,y,z){Z=z;let [a,b]=project(x,y);dx=(180-a)*Z*base;dy=(78-b)*Z*base;draw()}
 $('plus').onclick=()=>scaleTo(Z*1.65);$('minus').onclick=()=>scaleTo(Z/1.65);$('reset').onclick=home;
@@ -203,10 +342,10 @@ let pts=new Map(),start,moved;
 function mid(){let [a,b]=[...pts.values()];return b?[(a[0]+b[0])/2,(a[1]+b[1])/2,Math.hypot(a[0]-b[0],a[1]-b[1])]:[...a,1]}
 map.onpointerdown=e=>{if(e.button!==0)return;map.setPointerCapture(e.pointerId);start=relative(e);pts.set(e.pointerId,start);moved=pts.size>1;last=mid();$('tip').hidden=true};
 map.onpointermove=e=>{let a=relative(e);if(pts.has(e.pointerId)){pts.set(e.pointerId,a);let p=mid();if(Math.hypot(a[0]-start[0],a[1]-start[1])>4)moved=true;if(moved){map.classList.add('dragging');dx+=p[0]-last[0];dy+=p[1]-last[1];scaleTo(Z*p[2]/(last[2]||1),p[0],p[1]);last=p}return}
-if(e.pointerType!=='mouse')return;let t=e.target.closest('[data-city],[data-c],[data-id]'),tip=$('tip');if(mode||!t){tip.hidden=true;return}let r=logs.find(l=>l.id===t.dataset.id);tip.textContent=r?r.name+' · 查看足迹':cn(t.dataset.c);tip.hidden=false;tip.style.left=Math.min(innerWidth-tip.offsetWidth-8,e.clientX+15)+'px';tip.style.top=(e.clientY-42)+'px'};
+if(e.pointerType!=='mouse')return;let t=e.target.closest('[data-city],[data-c],[data-id]'),tip=$('tip');if(mode||!t){tip.hidden=true;return}let r=lookupPin(t.dataset.id);tip.textContent=r?r.name+(r.wish?' · 想去':' · '+when(r.date)):cn(t.dataset.c);tip.hidden=false;tip.style.left=Math.min(innerWidth-tip.offsetWidth-8,e.clientX+15)+'px';tip.style.top=(e.clientY-42)+'px'};
 map.onpointerleave=()=>$('tip').hidden=true;
 map.onpointerup=e=>{if(!pts.delete(e.pointerId))return;if(pts.size){last=mid();return}map.classList.remove('dragging');if(moved)return;let t=document.elementFromPoint(e.clientX,e.clientY)?.closest('[data-c],[data-id]');
-if(t?.dataset.id){let r=logs.find(v=>v.id===t.dataset.id);if(r)showVisits(r)}
+if(t?.dataset.id){let r=lookupPin(t.dataset.id);if(r)showPin(r)}
 else if(t?.dataset.c)country(t.dataset.c)};
 map.onpointercancel=()=>{pts.clear();map.classList.remove('dragging')};
 map.onkeydown=e=>{if(e.key==='+')scaleTo(Z*1.6);if(e.key==='-')scaleTo(Z/1.6);if(e.key==='0')home()};
@@ -223,10 +362,75 @@ for(let j=0;j<21;j++)scene+='<path d="M'+((j*47)%310)+' '+(71+j*2)+'h'+(11+j%7*6
 if(k===1)scene+='<path fill="'+f+'" d="M0 109 81 98 137 108 185 113 223 95 253 89 268 73 272 61 278 59 285 52 292 54 301 51 320 55V120H0Z"/><path fill="'+f+'" d="M247 52h8l3 39h-14ZM243 52h16v-3h-16ZM245 44l6-6 6 6ZM247 45v6h2v-6zm6 0v6h2v-6Z"/><path stroke="#ffdaa0" stroke-width="4" d="M251 46v3"/>';
 else{scene+='<path fill="'+f+'" d="M0 120V101Q55 66 115 91T210 88Q240 78 272 89T320 82V120Z"/>';let pagoda=k===2,levels=pagoda?5:3;scene+='<g fill="'+f+'" transform="translate(238 87)"><path d="M-30 0H30V-5H-30Zm7-5h46v-5h-46Z"/>';for(let j=0;j<levels;j++){let w=pagoda?20-j*2:42-j*9,h=pagoda?10:16;scene+='<g transform="translate(0 '+(-9-j*h)+')"><rect x="'+(-w*.55)+'" y="'+(-h*.68)+'" width="'+w*1.1+'" height="'+h*.7+'"/><path d="M-'+w+' -'+(h*.5)+' Q-'+(w*.5)+' -'+(h*.53)+' 0 -'+(j===levels-1?h*1.46:h*1.1)+' Q'+(w*.5)+' -'+(h*.53)+' '+w+' -'+(h*.5)+' Q0 -1 -'+w+' -'+(h*.5)+'Z"/>';for(let m=-2;m<=2;m++)scene+='<rect x="'+(m*w*.17-1)+'" y="-'+(h*.33)+'" width="2" height="3" fill="'+b+'"/>';scene+='</g>'}scene+='<path d="M0 -'+(levels*hgt(pagoda)+26)+'l2 14h-4Z"/></g>';function hgt(p){return p?10:16}}}
 return '<svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="'+id+'" x2="0" y2=".65"><stop stop-color="'+a+'"/><stop offset="1" stop-color="'+b+'"/></linearGradient><linearGradient id="w'+id+'" x2="0" y2="1"><stop stop-color="'+b+'"/><stop offset="1" stop-color="'+d+'"/></linearGradient></defs><rect width="320" height="120" fill="url(#'+id+')"/><circle cx="'+(k===0?167:201)+'" cy="39" r="17" fill="#fff5cd" opacity=".95"/>'+scene+'<path d="M148 28q4 0 6 3 2-4 6-4m-20 11q3 0 5 2 2-3 5-3m13-17q3 0 5 2 2-3 5-3" stroke="'+f+'" fill="none"/></svg>'}
-function refresh(skipDraw=false){calendar();let places=selection();let transfers=places.filter(r=>r.transit);
+const countryTitle=c=>c==='AE'?'阿联酋':cn(c);
+const uniqueBy=(arr,key)=>Array.from(new Map(arr.map(r=>[key(r),r])).values());
+const arrived=()=>logs.filter(r=>!r.transit);
+function cityGroups(){
+ const all=new Map();
+ for(const t of arrived().sort(desc)){
+  if(!t.city)continue;
+  const k=t.c+'|'+t.city;
+  if(!all.has(k))all.set(k,{title:t.city,c:t.c,records:[]});
+  all.get(k).records.push(t)
+ }
+ return [...all.values()]
+}
+function wishDetail(r){
+ popup(r.name,'<p class="banner">'+esc([countryTitle(r.c),r.category].filter(x=>x&&x!==r.name).join(' · ')||'想去')+'</p>'+(r.note?'<section class="visit"><p>'+esc(r.note)+'</p></section>':'')+'<div class="stack"><button class="btn gold" id="wishZoom">在地图上查看</button><button class="btn" id="wishBack">想去的地方</button></div>',showWishes);
+ $('wishBack').onclick=showWishes;
+ $('wishZoom').onclick=()=>{box.close();setView('wish');zoomPlace(r)}
+}
+function showWishes(){
+ popup('想去的地方 · '+wishes.length,wishes.length?'<div class="results" id="results"></div><button class="btn mint" id="seeWishes">在地图上查看全部</button>':'<div class="noWish">'+icon('star',36)+'<p>还没有收藏目的地</p><small>收藏后，这里会显示清单，地图会标出想去的区域。</small></div>');
+ if(!wishes.length)return;
+ items(wishes.map(r=>({name:r.name,sub:[r.name===countryTitle(r.c)?'':countryTitle(r.c),r.category,r.note].filter(Boolean).join(' · '),icon:'star',r})),v=>wishDetail(v.r));
+ $('results').classList.add('wishItems');
+ $('seeWishes').onclick=()=>{box.close();setView('wish')}
+}
+function showCities(){
+ const cities=cityGroups();
+ popup('去过的城市 · '+cities.length,'<p class="sub" id="cityRule"></p><div class="results" id="results"></div>');
+ $('cityRule').textContent=cityRule;
+ items(cities.map(t=>({name:t.title,sub:[countryTitle(t.c),...new Set(t.records.filter(v=>v.name!==t.title).map(v=>v.name)),t.records.length+'次到访'].join(' · '),t})),v=>list(v.t.records,v.name))
+}
+function showCountries(){
+ const groups=uniqueBy(arrived(),r=>r.c).map(r=>({c:r.c,places:distinct(arrived().filter(x=>x.c===r.c))})).sort((a,b)=>b.places.length-a.places.length)
+ popup('去过的国家 · '+groups.length,'<div class="results" id="results"></div>');
+ items(groups.map(t=>({name:countryTitle(t.c),sub:t.places.length+' 个到访地点',icon:'globe',t})),v=>list(arrived().filter(t=>t.c===v.t.c).sort(desc),v.name))
+}
+function stats(){
+ const parts=[[cityGroups().length,'去过的城市',showCities],[new Set(arrived().map(v=>v.c)).size,'去过的国家',showCountries],[wishes.length,'想去的地方',showWishes]];
+ $('stats').innerHTML=parts.map(([n,label],i)=>'<button class="metric '+(i===2?'wishCount':'')+'"><b>'+n+'</b><span>'+label+'</span></button>').join('<i></i>');
+ $('stats').querySelectorAll('button').forEach((b,i)=>b.onclick=parts[i][2]);
+ $('goWish').setAttribute('aria-pressed',String(view==='wish'));
+ $('goBeen').setAttribute('aria-pressed',String(view==='been'));
+ $('goWish').title=wishes.length?'查看想去的地方':'查看心愿清单';
+}
+function setView(next){
+ if(next==='wish'&&!wishes.length){showWishes();return}
+ view=next;endPick();refresh(true);fitVisits()
+}
+function showPin(t){if(t.wish)wishDetail(t);else showVisits(t)}
+function lookupPin(id){return [...logs,...wishes].find(t=>t.id===id)}
+function shown(){return view==='wish'?wishes:distinct(selection())}
+$('goBeen').onclick=()=>setView('been');
+$('goWish').onclick=()=>setView('wish');
+function refreshWishes(skipDraw){
+ $('transfer').hidden=true;
+ $('recentTitle').textContent='想去的地方';
+ $('all').innerHTML='全部心愿'+icon('right',16);$('all').onclick=showWishes;
+ $('recent').innerHTML=wishes.slice(0,4).map((r,i)=>'<button class="card" data-id="'+r.id+'">'+art(r,i)+'<div><strong>'+esc(r.name)+'</strong><small>'+esc(r.name===countryTitle(r.c)?r.category:countryTitle(r.c))+'</small></div></button>').join('');
+ $('recent').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>wishDetail(lookupPin(b.dataset.id)));
+ if(!skipDraw)draw()
+}
+
+$('goWish').insertAdjacentHTML('afterbegin',icon('star',15));
+function refresh(skipDraw=false){calendar();stats();
+if(view==='wish')return refreshWishes(skipDraw);
+$('all').innerHTML='全部足迹'+icon('right',16);$('all').onclick=()=>list();
+let places=selection();let transfers=places.filter(r=>r.transit);
 $('transfer').hidden=!transfers.length;$('transfer').textContent=transfers.length>1?transfers.length+' 次转机':transfers.map(r=>(years().length>1&&!activeYear()?when(r.date):Number(r.date.slice(5,7))+'月')+' · '+r.name+'转机').join(' / ');$('transfer').onclick=()=>transfers.length===1?showVisits(transfers[0]):list(transfers,'转机记录');
-lit=new Set(places.map(r=>r.c));let regional=distinct(places);
-$('stats').innerHTML=[[regional.length,'点亮地点'],[places.filter(r=>!r.transit).length,'到访记录'],[new Set(places.filter(v=>v.date).map(v=>v.date.slice(0,7))).size,'旅行月份']].map(([n,s])=>'<div><b>'+n+'</b>'+s+'</div>').join('<i></i>');
+lit=new Set(places.filter(v=>!v.transit).map(v=>v.c));
 $('recent').innerHTML=places.filter(v=>!v.transit).slice(0,4).map((r,i)=>'<button class="card" data-id="'+r.id+'">'+art(r,i)+'<div><strong>'+esc(r.name)+'</strong><small>'+(r.transit?'转机':r.kind==='country'?'待补城市':esc(cn(r.c)))+(r.date?' · '+r.date.slice(0,7).replace('-','.'):'')+'</small></div></button>').join('');
 $('recent').querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>showVisits(logs.find(r=>r.id===b.dataset.id)));if(!skipDraw)draw()}
 function popup(title,content,back){endPick();$('tip').hidden=true;$('toast').hidden=true;box.innerHTML='<div class="sectionhead"><div class="row">'+(back?'<button class="ico" id="back" aria-label="返回">'+icon('back')+'</button>':'')+'<h2>'+esc(title)+'</h2></div><button class="ico" id="close" aria-label="关闭">'+icon('close',22)+'</button></div>'+content;box.scrollTop=0;$('close').onclick=()=>box.close();if(back)$('back').onclick=back;if(!box.open)box.showModal()}
@@ -236,8 +440,8 @@ function rows(arr){items(arr.map(r=>({name:r.name,sub:[r.transit?'转机 · '+cn
 function list(arr=logs.slice().sort(desc),title='全部足迹'){
 popup(title+' · '+arr.length,'<input id="q" type="search" placeholder="搜索足迹、日期或随笔" aria-label="搜索已有足迹"><div class="results" id="results"></div>');$('q').oninput=()=>{let s=$('q').value.trim().toLowerCase();let a=arr.filter(r=>[r.name,...countries[r.c],r.date,when(r.date),r.note,r.transit?'转机':''].join(' ').toLowerCase().includes(s));rows(a);if(!a.length)$('results').innerHTML='<p class="sub">'+(s?'没有匹配的足迹':'还没有足迹，去点亮第一站吧。')+'</p>'};$('q').oninput()}
 $('all').onclick=()=>list();
-$('info').onclick=()=>popup('关于这张地图','<p class="sub">按年月记录去过的城市和景点。重复到访共用一个光点，转机单独记录。地图采用 Natural Earth 简化底图，位置仅作旅行示意。</p>');
-$('worldview').onclick=()=>{if(Z>1.001)home();else fitVisits()};
+$('info').onclick=()=>popup('关于这张地图','<p class="sub">顶部按历年去重统计，转机不计。每个目的地按所选时段内最近一次到访的年份着色，点开可看历次记录。薄荷绿表示想去。<br><br>区域为旅行示意，不代表实际行迹或精确边界。国内部分轮廓简化自阿里云 DataV，其他地点按大致范围标示。底图来自 Natural Earth。</p>');
+$('worldview').onclick=()=>{if(Z>1.001)home();else if(view==='wish')showWishes();else fitVisits()};
 $('share').onclick=async()=>{
  if(!/^https?:$/.test(location.protocol)){toast('可直接把这份 HTML 文件分享给朋友');return}
  const url=location.origin+location.pathname;
@@ -245,20 +449,21 @@ $('share').onclick=async()=>{
  try{await navigator.clipboard.writeText(url);toast('已复制地图链接')}catch{popup('分享地图','<input id="url" readonly aria-label="网页链接">');$('url').value=url;$('url').select()}
 };
 $('focus').innerHTML=icon('pin',20);$('focus').onclick=fitVisits;
-const cacheKey='my-atlas-475990-v2',statusButton=$('sync');
+const cacheKey='my-atlas-475990-v4',statusButton=$('sync');
 let busy=false,lastCheck=0,stamp=0;
 function parseRows(table){
- const expected=['年份','月份','地点','国家或地区','类型','经度','纬度','公开随笔'];
+ const expected=['年份','月份','地点','国家或地区','类型','经度','纬度','公开随笔','统计城市','类别'];
  if(!Array.isArray(table?.rows)||!expected.every((h,i)=>table.cols?.[i]?.label?.trim()===h))throw new Error('表头不匹配');
  const records=[];
  for(const {c:cells} of table.rows){
   const values=expected.map((_,i)=>String(cells?.[i]?.v??'').trim());
   if(!values.some(Boolean))continue;
-  let [yr,mo,name,area,type,lon,lat,note]=values;
+  let [yr,mo,name,area,type,lon,lat,note,city,category]=values;const wish=type==="想去";
   let x=Number(lon),y=Number(lat),c=codes.find(k=>cn(k)===area||k===area);
-  if(!/^[1-9]\d{3}$/.test(yr)||!/^0?([1-9]|1[0-2])$/.test(mo)||!name||!area||!['到访','转机'].includes(type)||!lon||!lat||!(Math.abs(x)<=180&&Math.abs(y)<=90))throw new Error('足迹数据不完整');
+  if(!wish&&(!/^[1-9]\d{3}$/.test(yr)||!/^0?([1-9]|1[0-2])$/.test(mo)))throw new Error('日期格式不正确');
+  if(!name||!area||!['到访','转机','想去'].includes(type)||!lon||!lat||!(Math.abs(x)<=180&&Math.abs(y)<=90))throw new Error('数据不完整');
   if(!c){c='extra_'+encodeURIComponent(area);countries[c]=[area]}
-  records.push({id:'cloud_'+records.length,name,c,x,y,kind:'place',transit:type==='转机',date:yr+'-'+mo.padStart(2,'0'),note});
+  records.push({id:'cloud_'+records.length,name,c,x,y,kind:'place',transit:type==='转机',date:wish?'':yr+'-'+mo.padStart(2,'0'),note,city,wish,category});
  }
  return records
 }
@@ -280,10 +485,10 @@ function decodeResponse(s){
  if(v||row.length){row.push(v);lines.push(row)}
  return {cols:lines.shift().map(label=>({label})),rows:lines.map(values=>({c:values.map(v=>({v}))}))}
 }
-function signature(rows){return JSON.stringify(rows.map(r=>[r.date,r.name,r.c,r.x,r.y,r.note,!!r.transit]))}
+function signature(rows){return JSON.stringify(rows.map(r=>[r.date,r.name,r.c,r.x,r.y,r.note,!!r.transit,r.wish,r.city,r.category]))}
 function installRows(rows){
- if(signature(rows)===signature(logs))return;
- logs=rows;
+ if(signature(rows)===signature([...logs,...wishes]))return;
+ present(rows);
  if(period&&!selection().length)period='';
  if(box.open)box.close();
  refresh(true);fitVisits();
@@ -291,7 +496,7 @@ function installRows(rows){
 function restore(){
  try{
   const saved=JSON.parse(localStorage.getItem(cacheKey));
-  if(saved){const cached=parseRows(saved.table);logs=cached;stamp=saved.stamp}
+  if(saved){const cached=parseRows(saved.table);present(cached);stamp=saved.stamp}
  }catch{}
 }
 async function sync(manual=false){
@@ -300,7 +505,7 @@ async function sync(manual=false){
  statusButton.disabled=true;statusButton.textContent='同步中…';
  const ctl=new AbortController(),clock=setTimeout(()=>ctl.abort(),12000);
  try{
-  const res=await fetch('https://docs.google.com/spreadsheets/d/1Fx8G5G9AXjY6tBsE-ls52VVhdlNkBzzxKMoDDs11O6E/export?format=csv&gid=827885287&fresh='+lastCheck,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:ctl.signal});
+  const res=await fetch('https://docs.google.com/spreadsheets/d/1Fx8G5G9AXjY6tBsE-ls52VVhdlNkBzzxKMoDDs11O6E/export?format=csv&gid=480916&fresh='+lastCheck,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:ctl.signal});
   if(!res.ok)throw new Error('读取失败');
   const table=decodeResponse(await res.text()),rows=parseRows(table);
   installRows(rows);
@@ -308,7 +513,7 @@ async function sync(manual=false){
   try{localStorage.setItem(cacheKey,JSON.stringify({stamp,table}))}catch{}
   statusButton.textContent='已同步 ↻';
   statusButton.title='上次同步 '+new Date(stamp).toLocaleString('zh-CN')+'，点击刷新';
-  if(manual)toast('已同步 '+logs.length+' 条足迹')
+  if(manual)toast('已同步 '+logs.length+' 条足迹、'+wishes.length+' 个心愿')
  }catch{
   statusButton.textContent='离线副本 · 重试';
   statusButton.title=stamp?'最近成功同步于 '+new Date(stamp).toLocaleString('zh-CN'):'显示随网页保存的足迹';
@@ -316,6 +521,7 @@ async function sync(manual=false){
  }finally{clearTimeout(clock);statusButton.disabled=false;busy=false}
 }
 statusButton.onclick=()=>sync(true);
+present(parseRows({cols:initialFeed[0].map(label=>({label})),rows:initialFeed.slice(1).map(v=>({c:v.map(x=>({v:x}))}))}));
 restore();
 resize(true);refresh(true);fitVisits();new ResizeObserver(resize).observe(map);
 sync();
